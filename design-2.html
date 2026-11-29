@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Design 2: Terminal Aesthetic</title><style>
+:root {
+  --bg:#0d1117; --fg:#c5c6c7; --muted:#6e7681; --accent:#e9c062;
+  --comment:#7f848e; --success:#238636; --error:#e0245e;
+  --h1-scale:2rem; --body-scale:0.875rem; --code-font:inherit;
+}
+body {font-family:"SF Mono","Roboto Mono","Ubuntu Mono",monospace;background:var(--bg);color:var(--fg);background-image:linear-gradient(rgba(0,0,0,0.3)1px,transparent 1px);background-size:100%20px;transition:background .3s;}
+code{font-family:var(--code-font,inherit);font-size:0.875rem;color:#bfc5dd;line-height:1.4;background:#1e2130;border:1px solid #30363d;border-radius:4px;padding:1rem;overflow-x:auto;}
+.code-inline{font-family:inherit;background:#2d3748;color:#e2e8f0;padding:0.2rem0.4rem;border-radius:3px;font-size:85%;}
+.hero h1{font-size:var(--h1-scale);font-weight:normal;letter-spacing:0.1em;color:var(--fg);margin-bottom:var(--space-1);}
+.terminal-badge{display:inline-block;padding:0.2rem0.4rem;font-size:0.75rem;background:var(--accent);color:#111;border-radius:3px;font-weight:600;}
+nav{border-top:1px solid var(--muted);border-bottom:1px solid var(--muted);padding:var(--space-2)0;}
+nav a{color:var(--muted);text-decoration:none;font-size:var(--caption-scale);margin-right:var(--space-3);}
+nav a.active{color:var(--fg);}
+.hero h1{font-size:var(--h1-scale);font-weight:normal;letter-spacing:0.1em;color:var(--fg);margin-bottom:var(--space-1);}
+</style></head><body><div class="container"><h1>Direction 2: Terminal Aesthetic</h1><p class="tagline">Senior Software Engineer — Engineering Manager roles</p><p>Developer-focused with terminal-inspired colors. Background: #0d1117, Text: #e6edf3, Accent: #e9c062.</p><p>Code: `printf "Hello, World!\n";`. <span class="terminal-badge">BUFFER: 42/100 lines used</span></p><p>Principles: Monospace typography as default, code formatting as visual element, terminal color palette, subtle scan-line texture, command history visualizer.</p></div><nav><a href="#" class="active">Home</a><a href="#">Work</a><a href="#">About</a></nav><pre class="code-block"><span class="code-inline">const x = 42;</span> <span class="code-inline">let y = true;</span></pre></body></html>

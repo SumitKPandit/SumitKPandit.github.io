@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Design 4: Engineering</title><style>
+:root {
+  --bg:#0f0f23; --fg:#d6d6e2; --muted:#5a5a5a; --accent:#4a90e2;
+  --success:#28a745; --error:#dc3545; --warning:#ffc107;
+  --card-bg:#1a1a2e; --h1-scale:2rem; --metric-scale:1.5rem;
+  --body-scale:0.875rem;
+}
+body {font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);}
+.metrics-display{background:var(--card-bg);border-radius:8px;padding:2rem;margin:2rem0;}
+.metric{display:flex;align-items:center;padding:0.5rem0;border-bottom:1pxsolid var(--muted);}
+.metric:last-child{border-bottom:none;}
+.metric-value{min-width:80px;font-size:var(--metric-scale);font-weight:600;color:var(--fg);}
+.metric-label{color:var(--muted);font-size:var(--body-scale);text-transform:uppercase;letter-spacing:0.05em;}
+.metric-icon{width:20px;height:20px;margin-right:0.5rem;opacity:0.8;}
+.metric-value.ok{color:var(--success);}
+.metric-value.error{color:var(--error);}
+.metric-value.warning{color:var(--warning);}
+.kpi-card{background:var(--card-bg);border-radius:8px;padding:1.5rem;text-align:center;transition:transform .2sease;}
+.kpi-card:hover{transform:translateY(-2px);}
+.kpi-number{font-size:2.5rem;font-weight:700;color:var(--fg);margin-bottom:0.25rem;}
+.kpi-label{font-size:var(--body-scale);color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;}
+.summary-section{background:var(--card-bg);border-radius:8px;padding:1.5rem;margin:2rem0;}
+.section-title{font-size:var(--h1-scale);color:var(--fg);margin-bottom:var(--space-3);}
+.summary-list{list-style:none;padding:0;}
+.summary-listli{display:flex;justify-content:space-between;padding:0.25rem0;color:var(--muted);font-size:var(--body-scale);}
+.btn-primary{display:inline-block;padding:0.75rem1.5rem;background:var(--accent);color:#fff;border:none;border-radius:4px;font-size:var(--body-scale);font-weight:500;cursor:pointer;transition:background .2s ease;}
+.btn-primary:hover{background:#357ab8;}
+nav{padding:var(--space-2)0;border-bottom:1pxsolid var(--muted);}
+nav a{color:var(--muted);text-decoration:none;margin-right:var(--space-4);font-size:var(--caption-scale);}
+nav a:hover{color:var(--fg);}
+</style></head><body><div class="container"><h1>Direction 4: Engineering</h1><p class="tagline">Senior Software Engineer — Engineering Manager roles</p><p>Deep dark mode, engineering aesthetic. Background: #0f0f23, Text: #d6d6e2, Accent: #4a90e2.</p><h2>System Performance Metrics</h2><div class="metrics-display"><div class="metric"><div class="metric-value ok">42ms</div><div class="metric-label">avg-response-time</div><div class="metric-icon"></div></div><div class="metric"><div class="metric-value error">0.02%</div><div class="metric-label">error-rate</div><div class="metric-icon"></div></div><div class="metric"><div class="metric-value ok">99.98%</div><div class="metric-label">uptime</div><div class="metric-icon"></div></div></div><h2>Key Performance Indicators</h2><div class="kpi-card"><div class="kpi-number">10K</div><div class="kpi-label">Monthly Active Users</div></div><div class="kpi-card"><div class="kpi-number">99.98%</div><div class="kpi-label">Uptime</div></div><nav><a href="#">Home</a><a href="#">Metrics</a><a href="#">About</a></nav><button class="btn-primary">View Detailed Metrics</button></div></body></html>

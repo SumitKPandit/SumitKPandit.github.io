@@ -3,32 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%230E0F13%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2218%22 text-anchor=%22middle%22 fill=%22%23C9A15F%22 font-family=%22monospace%22%3ES%3C/text%3E%3C/svg%3E">
-<title>Sumit Kumar Pandit — Senior Software Engineer</title>
-<meta name="description" content="Sumit Kumar Pandit — Senior Software Engineer, full-stack development and technical leadership.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23F0F4F8%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%231B2A4A%22 font-family=%22sans-serif%22%3ES%3C/text%3E%3C/svg%3E">
+<title>Sumit Kumar Pandit</title>
+<meta name="description" content="Sumit Kumar Pandit — Senior Software Engineer and Engineering Manager, 11+ years in full-stack development.">
 <link rel="canonical" href="https://sumitkpandit.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sumit Kumar Pandit — Senior Software Engineer">
-<meta property="og:description" content="Senior Software Engineer with 11+ years in full-stack development, targeting Engineering Manager roles.">
+<meta property="og:title" content="Sumit Kumar Pandit">
+<meta property="og:description" content="Senior Software Engineer with 11+ years in full-stack development, transitioning into engineering management.">
 <meta property="og:url" content="https://sumitkpandit.github.io/">
-<meta property="og:site_name" content="sumitkpandit.github.io">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Sumit Kumar Pandit — Senior Software Engineer">
-<meta name="twitter:description" content="Senior Software Engineer with 11+ years in full-stack development, targeting Engineering Manager roles.">
+<meta name="twitter:title" content="Sumit Kumar Pandit">
+<meta name="twitter:description" content="Senior Software Engineer with 11+ years in full-stack development.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0E0F13;
-    --surface: #16181F;
-    --line: #262A33;
-    --text: #F2EEE4;
-    --text-dim: #8A8F9C;
-    --accent: #C9A15F;
-    --serif: 'Fraunces', serif;
-    --sans: 'Inter', sans-serif;
-    --mono: 'IBM Plex Mono', monospace;
+    --bg: #F0F4F8;
+    --surface: #FFFFFF;
+    --line: #C8D2DE;
+    --line-light: #DCE3EB;
+    --text: #1B2A4A;
+    --text-dim: #3A4F6F;
+    --text-muted: #5A6B8A;
+    --mono: 'JetBrains Mono', 'SF Mono', monospace;
+    --sans: 'Manrope', system-ui, -apple-system, sans-serif;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -37,7 +36,6 @@
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1 !important; transform: none !important; }
   }
 
   body {
@@ -47,118 +45,93 @@
     font-size: 16px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    -moz-osx-font-smoothing: grayscale;
   }
 
-  a { color: inherit; }
-  ::selection { background: var(--accent); color: #0E0F13; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  ::selection { background: var(--text); color: var(--bg); }
 
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 56px; }
+  /* LAYOUT */
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 48px; }
+  @media (max-width: 640px) { .wrap { padding: 0 24px; } }
 
   /* NAV */
-  .nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-  .nav-inner { max-width: 1120px; margin: 0 auto; padding: 20px 56px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-  .nav-mark { font-family: var(--mono); font-size: 13px; color: var(--text-dim); letter-spacing: 0.02em; }
-  .nav-mark span { color: var(--accent); }
-  .nav-links { display: flex; gap: 36px; list-style: none; }
-  .nav-links a { font-size: 13px; text-decoration: none; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.12em; transition: color 0.15s ease; }
+  .nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .nav-inner { max-width: 1080px; margin: 0 auto; padding: 16px 48px; display: flex; justify-content: space-between; align-items: center; }
+  @media (max-width: 640px) { .nav-inner { padding: 12px 24px; } }
+  .nav-name { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a { font-size: 13px; color: var(--text-dim); text-decoration: none; transition: color 0.15s; }
   .nav-links a:hover { color: var(--text); }
-  .theme-toggle, .nav-toggle { background: none; border: 1px solid var(--line); color: var(--text-dim); font-family: var(--mono); font-size: 11px; padding: 6px 12px; cursor: pointer; border-radius: 0; text-transform: uppercase; letter-spacing: 0.1em; }
-  .theme-toggle:hover, .nav-toggle:hover { color: var(--text); border-color: var(--accent); }
-  .nav-toggle { display: none; }
-  @media (max-width: 720px) {
-    .nav-toggle { display: inline-block; }
-    .nav-links { display: none; }
-    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 64px; right: 24px; background: var(--surface); border: 1px solid var(--line); padding: 16px 20px; gap: 14px; }
+  @media (max-width: 640px) {
+    .nav-links { gap: 16px; }
+    .nav-links a { font-size: 12px; }
   }
 
   /* HERO */
-  .hero { padding: 96px 0 80px; border-top: none; }
-  .hero-eyebrow { font-family: var(--mono); font-size: 12px; color: var(--text-dim); margin-bottom: 32px; display: flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: 0.14em; }
-  .hero-eyebrow .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-  .terminal {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    padding: 20px 24px;
-    font-family: var(--mono);
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--text-dim);
-    max-width: 640px;
-    margin-bottom: 40px;
-    min-height: 92px;
-  }
-  .terminal .prompt { color: var(--accent); }
-  .terminal .cursor { display: inline-block; width: 8px; height: 14px; background: var(--accent); vertical-align: middle; margin-left: 2px; animation: blink 1s steps(2) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  .hero-name { font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 7vw, 5.2rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--text); max-width: 12ch; }
-  .hero-statement { margin-top: 28px; font-size: 20px; line-height: 1.6; max-width: 56ch; color: var(--text-dim); }
-  .hero-statement strong { color: var(--text); font-weight: 500; }
-  .hero-facts { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 8px 40px; font-family: var(--mono); font-size: 12px; color: var(--text-dim); padding-top: 28px; border-top: 1px solid var(--line); text-transform: uppercase; letter-spacing: 0.1em; }
-  .hero-facts a { color: var(--text-dim); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: color 0.15s ease, border-color 0.15s ease; }
-  .hero-facts a:hover { color: var(--accent); border-color: var(--accent); }
+  .hero { padding: 100px 0 64px; }
+  .hero-name { font-size: clamp(3rem, 7vw, 5rem); font-weight: 700; line-height: 1.0; letter-spacing: -0.03em; max-width: 12ch; }
+  .hero-role { margin-top: 24px; font-size: 17px; color: var(--text-dim); max-width: 60ch; line-height: 1.7; }
+  .hero-role strong { color: var(--text); font-weight: 600; }
+  .hero-meta { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px 32px; font-size: 13px; color: var(--text-muted); font-family: var(--mono); }
+  .hero-meta a { color: var(--text-dim); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: color 0.15s, border-color 0.15s; }
+  .hero-meta a:hover { color: var(--text); border-color: var(--text); }
 
-  /* SECTION */
-  section { padding: 96px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 120px 1fr; gap: 32px; }
-  .section-index { font-family: var(--mono); font-size: 12px; color: var(--text-dim); padding-top: 8px; text-transform: uppercase; letter-spacing: 0.12em; }
-  .section-index .n { color: var(--accent); }
-  .section-body h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 40px; letter-spacing: -0.015em; line-height: 1.1; }
-  @media (max-width: 720px) { section { grid-template-columns: 1fr; } .section-index { padding-top: 0; margin-bottom: -16px; } }
+  /* SECTIONS */
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  .section-row { display: grid; grid-template-columns: 160px 1fr; gap: 40px; }
+  @media (max-width: 720px) { .section-row { grid-template-columns: 1fr; gap: 16px; } }
+  .section-label { font-family: var(--mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; padding-top: 6px; }
+  .section-body h2 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 24px; }
+  .section-body p { max-width: 68ch; color: var(--text-dim); font-size: 16px; line-height: 1.75; }
+  .section-body p + p { margin-top: 16px; }
+  .section-body strong { color: var(--text); font-weight: 600; }
 
   /* ABOUT */
-  .about p { max-width: 64ch; color: var(--text-dim); font-size: 19px; line-height: 1.8; }
-  .about p + p { margin-top: 22px; }
-  .about strong { color: var(--text); font-weight: 500; }
-  .how-i-work { margin-top: 40px; background: var(--surface); border: 1px solid var(--line); padding: 22px 26px; font-family: var(--mono); font-size: 13px; line-height: 1.7; color: var(--text-dim); max-width: 64ch; }
-  .how-i-work .comment { color: var(--accent); }
+  .how-i-work { margin-top: 32px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); font-size: 13px; line-height: 1.7; color: var(--text-dim); max-width: 68ch; }
+  .how-i-work .label { font-family: var(--mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; display: block; }
 
   /* EXPERIENCE */
-  .role { display: grid; grid-template-columns: 140px 1fr; gap: 28px; padding: 36px 0; border-top: 1px solid var(--line); }
+  .role { padding: 28px 0; border-top: 1px solid var(--line-light); }
   .role:first-child { border-top: none; padding-top: 0; }
-  .role-years { font-family: var(--mono); font-size: 12px; color: var(--text-dim); padding-top: 6px; text-transform: uppercase; letter-spacing: 0.1em; }
-  .role.current .role-years { color: var(--accent); }
-  .role-company { font-family: var(--serif); font-size: 24px; font-weight: 500; color: var(--text); margin-bottom: 2px; }
-  .role-title { font-size: 14px; color: var(--accent); margin-bottom: 16px; }
-  .role ul { list-style: none; max-width: 62ch; }
-  .role li { position: relative; padding-left: 22px; margin-bottom: 10px; color: var(--text-dim); font-size: 16px; line-height: 1.7; }
-  .role li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 1px; background: var(--accent); }
+  .role-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 2px; }
+  .role-company { font-size: 17px; font-weight: 600; }
+  .role-dates { font-family: var(--mono); font-size: 11px; color: var(--text-muted); }
+  .role-title { font-size: 13px; color: var(--text-dim); margin-bottom: 12px; }
+  .role ul { list-style: none; max-width: 72ch; }
+  .role li { position: relative; padding-left: 14px; margin-bottom: 6px; color: var(--text-dim); font-size: 15px; line-height: 1.7; }
+  .role li::before { content: "—"; position: absolute; left: 0; color: var(--text-muted); font-size: 11px; top: 2px; }
   .role li:last-child { margin-bottom: 0; }
-  @media (max-width: 720px) { .role { grid-template-columns: 1fr; gap: 8px; } }
 
   /* SKILLS */
-  .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 44px 48px; }
-  .skill-group dt { font-family: var(--mono); font-size: 11px; color: var(--accent); margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.14em; }
-  .skill-group dd { display: flex; flex-wrap: wrap; gap: 8px 10px; }
-  .tag { font-size: 14px; color: var(--text); padding: 6px 14px; border: 1px solid var(--line); border-radius: 0; background: transparent; }
-  @media (max-width: 720px) { .skills-grid { grid-template-columns: 1fr; } }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 28px 40px; }
+  .skill-group dt { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 8px; font-family: var(--mono); }
+  .skill-group dd { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+  .tag { font-size: 12px; color: var(--text); padding: 3px 8px; border: 1px solid var(--line); background: var(--surface); }
 
   /* RECOGNITION */
   .recognition-list { display: flex; flex-direction: column; }
-  .recognition-row { display: grid; grid-template-columns: 1fr auto auto; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); align-items: baseline; }
-  .recognition-row:first-child { border-top: none; }
-  .recognition-row .title { font-size: 17px; color: var(--text); font-family: var(--serif); }
-  .recognition-row .org { font-family: var(--mono); font-size: 12px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; }
-  .recognition-row .year { font-family: var(--mono); font-size: 12px; color: var(--accent); }
-  @media (max-width: 720px) { .recognition-row { grid-template-columns: 1fr auto; } .recognition-row .org { grid-column: 1 / 2; } }
+  .recognition-row { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line-light); gap: 16px; flex-wrap: wrap; }
+  .recognition-row:first-child { border-top: none; padding-top: 0; }
+  .recognition-row .title { font-size: 14px; font-weight: 500; }
+  .recognition-row .meta { font-size: 12px; color: var(--text-muted); font-family: var(--mono); }
 
   /* CONTACT */
-  .contact p { max-width: 56ch; color: var(--text-dim); font-size: 19px; margin-bottom: 40px; line-height: 1.75; }
-  .contact-cta { display: inline-flex; align-items: baseline; gap: 14px; font-family: var(--serif); font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 500; color: var(--text); text-decoration: none; padding-bottom: 12px; border-bottom: 1px solid var(--line); transition: border-color 0.2s ease, color 0.2s ease; }
-  .contact-cta:hover { border-color: var(--accent); color: var(--accent); }
-  .contact-cta .arrow { font-family: var(--sans); font-size: 0.55em; }
-  .contact-secondary { margin-top: 32px; display: flex; gap: 32px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; }
-  .contact-secondary a { color: var(--text-dim); text-decoration: none; border-bottom: 1px solid transparent; }
-  .contact-secondary a:hover { color: var(--text); border-color: var(--line); }
+  .contact-text { max-width: 56ch; font-size: 16px; color: var(--text-dim); margin-bottom: 24px; line-height: 1.7; }
+  .contact-links { display: flex; gap: 20px; flex-wrap: wrap; }
+  .contact-links a { font-size: 14px; font-weight: 500; color: var(--text); border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color 0.15s; }
+  .contact-links a:hover { border-color: var(--text); }
 
-  [data-theme="light"] { --bg: #F2EEE4; --surface: #E8E2D4; --line: #D2CAB8; --text: #14161A; --text-dim: #5A5E68; --accent: #8A6A2F; }
-  body { transition: background 0.25s ease, color 0.25s ease; }
+  /* FOOTER */
+  footer { padding: 32px 0; border-top: 1px solid var(--line); font-size: 11px; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: var(--mono); letter-spacing: 0.05em; }
 
-  footer { padding: 40px 0 60px; font-family: var(--mono); font-size: 11px; color: var(--text-dim); border-top: 1px solid var(--line); display: flex; justify-content: space-between; text-transform: uppercase; letter-spacing: 0.1em; }
-
-  /* reveal */
-  .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  /* REVEAL */
+  .reveal { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
   .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -167,27 +140,17 @@
   "name": "Sumit Kumar Pandit",
   "jobTitle": "Senior Software Engineer",
   "url": "https://sumitkpandit.github.io/",
-  "sameAs": ["https://linkedin.com/in/sumitkpandit"],
+  "sameAs": ["https://linkedin.com/in/sumitkpandit", "https://github.com/sumitkpandit"],
   "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}
 }
-</script>
-<script>
-  (function(){
-    var saved = localStorage.getItem('theme');
-    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var theme = saved || (prefersDark ? 'dark' : 'light');
-    if (theme === 'light') document.documentElement.setAttribute('data-theme','light');
-  })();
 </script>
 </head>
 <body>
 
-<nav class="nav" aria-label="Primary">
+<nav class="nav">
   <div class="nav-inner">
-    <div class="nav-mark">sumitkpandit<span>.in</span></div>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">Menu</button>
-    <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">Light</button>
-    <ul class="nav-links" id="nav-links">
+    <span class="nav-name">Sumit Kumar Pandit</span>
+    <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -198,85 +161,82 @@
 
 <main class="wrap">
 
-  <section class="hero" id="top" style="border-top:none;">
-    <div class="hero-eyebrow reveal"><span class="dot"></span>Open to Engineering Manager &amp; senior IC roles</div>
-    <div class="terminal" id="terminal" aria-live="polite">
-      <span class="prompt">$ </span><span id="term-text"></span><span class="cursor" id="term-cursor"></span>
-    </div>
-    <h1 class="hero-name reveal">Sumit Kumar Pandit</h1>
-    <p class="hero-statement reveal">Senior Software Engineer with <strong>11+ years</strong> in full-stack development, currently carrying <strong>Team Lead</strong> scope ahead of a move into engineering management.</p>
-    <div class="hero-facts reveal">
+  <section class="hero">
+    <h1 class="hero-name">Sumit Kumar Pandit</h1>
+    <p class="hero-role">Building client-facing applications end to end — from architecture through production. <strong>11+ years</strong> across SaaS, healthcare, consulting, and enterprise. Currently leading technical direction for a cross-functional team at Onclusive.</p>
+    <div class="hero-meta">
       <span>Bengaluru, India</span>
-      <span>4 companies · 11+ years</span>
-      <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="#contact">Get in touch ↓</a>
+      <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
+      <a href="#contact">Email</a>
     </div>
   </section>
 
   <section id="about">
-    <div class="section-index"><span class="n">01</span> — About</div>
-    <div class="section-body about">
-      <h2 class="reveal">Building things that hold up under real usage.</h2>
-      <p class="reveal">I build client-facing full-stack applications end to end — from architecture through production launch. For the past two years I've been running technical direction and sprint planning for a cross-functional team in a de facto Team Lead capacity, ahead of a formal transition into an <strong>Engineering Manager</strong> role.</p>
-      <p class="reveal">My background spans consumer-facing SaaS at Onclusive, healthcare systems at Cerner, database and reporting engineering at EY, and large-scale SAP implementations at IBM. Mentoring has been a constant thread through every one of them.</p>
-      <div class="how-i-work reveal">
-        <span class="comment">// how I work</span><br>
-        ship small, measure, iterate.<br>
-        prefer boring tech that scales over clever tech that doesn't.<br>
-        review code like a teacher, not a gatekeeper.<br>
-        mentor > manage.
+    <div class="section-row">
+      <div class="section-label">About</div>
+      <div class="section-body">
+        <h2>Building things that hold up under real usage.</h2>
+        <p>I build full-stack applications from concept to production. My background spans consumer-facing SaaS at Onclusive, healthcare systems at Cerner, database engineering at EY, and large-scale SAP implementations at IBM. Mentoring has been a constant thread through all of it.</p>
+        <p>For the past two years I've been running technical direction and sprint planning in a de facto Team Lead capacity, ahead of a formal move into engineering management.</p>
+        <div class="how-i-work">
+          <span class="label">How I work</span>
+          Ship small, measure, iterate. Prefer boring tech that scales over clever tech that doesn't. Review code like a teacher, not a gatekeeper. Mentor over manage.
+        </div>
       </div>
     </div>
   </section>
 
   <section id="experience">
-    <div class="section-index"><span class="n">02</span> — Experience</div>
-    <div class="section-body">
-      <h2 class="reveal">Four companies, one throughline.</h2>
-      <div class="role current reveal">
-        <div class="role-years">2022 —<br>Present</div>
-        <div>
-          <div class="role-company">Onclusive India</div>
+    <div class="section-row">
+      <div class="section-label">Experience</div>
+      <div class="section-body">
+        <h2>Four companies, one throughline.</h2>
+        <div class="role">
+          <div class="role-header">
+            <span class="role-company">Onclusive India</span>
+            <span class="role-dates">2022 — Present</span>
+          </div>
+          <div class="role-title">Senior Software Engineer (de facto Team Lead)</div>
+          <ul>
+            <li>Own technical direction, sprint planning, and delivery quality for a cross-functional team.</li>
+            <li>Architected and shipped Onclusive 360, the company's flagship self-serve media monitoring platform.</li>
+            <li>Delivered the Editorial Tool end to end — from design through production launch.</li>
+            <li>Driving the Unified Product initiative, consolidating Onclusive's suite into a single platform.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="role-header">
+            <span class="role-company">Cerner Corporation</span>
+            <span class="role-dates">2020 — 2022</span>
+          </div>
           <div class="role-title">Senior Software Engineer</div>
           <ul>
-            <li>Serving in a de facto Team Lead capacity — owning technical direction, sprint planning, and delivery quality for a cross-functional team.</li>
-            <li>Architected and shipped Onclusive 360, the company's flagship self-serve media monitoring platform, from concept through production release.</li>
-            <li>Delivered the Editorial Tool, an internal web application, end to end — from initial design through production launch.</li>
-            <li>Driving the Unified Product initiative, consolidating Onclusive's suite of offerings into a single, cohesive platform experience.</li>
+            <li>Designed and delivered end-to-end software enhancements across analysis, design, coding, and testing.</li>
+            <li>Built the workflow for enabling/disabling health record features on the patient portal.</li>
+            <li>Provided architecture guidance and led process-improvement initiatives.</li>
           </ul>
         </div>
-      </div>
-      <div class="role reveal">
-        <div class="role-years">2020 —<br>2022</div>
-        <div>
-          <div class="role-company">Cerner Corporation</div>
-          <div class="role-title">Senior Software Engineer → Software Engineer III</div>
+        <div class="role">
+          <div class="role-header">
+            <span class="role-company">EY GDS India</span>
+            <span class="role-dates">2018 — 2020</span>
+          </div>
+          <div class="role-title">Consultant</div>
           <ul>
-            <li>Designed and delivered end-to-end software enhancements — analysis, design, coding, debugging, and testing — balancing new capability against long-term maintainability.</li>
-            <li>Designed the workflow for enabling and disabling health record features on the patient portal, and built the history view for the results applet.</li>
-            <li>Provided high-level architecture guidance and led process-improvement initiatives across development, deployment, and monitoring.</li>
+            <li>Improved core database procedure performance by 60% through SQLScript optimization.</li>
+            <li>Delivered technical designs and unit-tested code against functional specs.</li>
           </ul>
         </div>
-      </div>
-      <div class="role reveal">
-        <div class="role-years">2018 —<br>2020</div>
-        <div>
-          <div class="role-company">EY GDS India</div>
-          <div class="role-title">Consultant I</div>
+        <div class="role">
+          <div class="role-header">
+            <span class="role-company">IBM India</span>
+            <span class="role-dates">2014 — 2018</span>
+          </div>
+          <div class="role-title">Associate → Senior System Engineer</div>
           <ul>
-            <li>Improved core database procedure performance by 60% through targeted optimization of SQLScript statements.</li>
-            <li>Delivered technical designs and unit-tested code against functional specs, supporting business users through design reviews, FUTs, and UATs.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="role reveal">
-        <div class="role-years">2014 —<br>2018</div>
-        <div>
-          <div class="role-company">IBM India</div>
-          <div class="role-title">Associate System Engineer → Senior System Engineer</div>
-          <ul>
-            <li>Contributed to end-to-end SAP implementation projects for Matthews International, Tapestry Inc., and Zalora.</li>
-            <li>Developed reports, interfaces, conversions, enhancements, and forms (RICEF) across MM, PP, PS, OTC, RTR, and RTC modules.</li>
+            <li>Contributed to SAP implementation projects for Matthews International, Tapestry, and Zalora.</li>
+            <li>Developed RICEF objects across MM, PP, PS, OTC, RTR, and RTC modules.</li>
           </ul>
         </div>
       </div>
@@ -284,57 +244,63 @@
   </section>
 
   <section id="skills">
-    <div class="section-index"><span class="n">03</span> — Skills</div>
-    <div class="section-body">
-      <h2 class="reveal">The stack, end to end.</h2>
-      <dl class="skills-grid">
-        <div class="skill-group reveal">
-          <dt>Languages</dt>
-          <dd><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Ruby</span><span class="tag">ABAP</span></dd>
-        </div>
-        <div class="skill-group reveal">
-          <dt>Frontend</dt>
-          <dd><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Vue</span><span class="tag">Nuxt</span><span class="tag">Pinia</span><span class="tag">Vite</span><span class="tag">SASS</span></dd>
-        </div>
-        <div class="skill-group reveal">
-          <dt>Backend &amp; APIs</dt>
-          <dd><span class="tag">REST APIs</span><span class="tag">Ruby on Rails</span><span class="tag">NestJS</span><span class="tag">OOP</span></dd>
-        </div>
-        <div class="skill-group reveal">
-          <dt>Data &amp; tools</dt>
-          <dd><span class="tag">MySQL</span><span class="tag">SAP (RICEF)</span><span class="tag">Git</span><span class="tag">Jenkins</span><span class="tag">Jest</span></dd>
-        </div>
-        <div class="skill-group reveal">
-          <dt>Leadership</dt>
-          <dd><span class="tag">Technical direction</span><span class="tag">Sprint planning</span><span class="tag">Mentoring</span><span class="tag">Architecture reviews</span></dd>
-        </div>
-      </dl>
+    <div class="section-row">
+      <div class="section-label">Skills</div>
+      <div class="section-body">
+        <h2>The stack, end to end.</h2>
+        <dl class="skills-grid">
+          <div class="skill-group">
+            <dt>Languages</dt>
+            <dd><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Ruby</span></dd>
+          </div>
+          <div class="skill-group">
+            <dt>Frontend</dt>
+            <dd><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Vue</span><span class="tag">Nuxt</span><span class="tag">Vite</span><span class="tag">SASS</span></dd>
+          </div>
+          <div class="skill-group">
+            <dt>Backend</dt>
+            <dd><span class="tag">Node.js</span><span class="tag">Ruby on Rails</span><span class="tag">NestJS</span><span class="tag">REST APIs</span></dd>
+          </div>
+          <div class="skill-group">
+            <dt>Data & tools</dt>
+            <dd><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">Jenkins</span><span class="tag">Jest</span><span class="tag">Docker</span></dd>
+          </div>
+          <div class="skill-group">
+            <dt>Leadership</dt>
+            <dd><span class="tag">Technical direction</span><span class="tag">Sprint planning</span><span class="tag">Mentoring</span><span class="tag">Architecture reviews</span></dd>
+          </div>
+        </dl>
+      </div>
     </div>
   </section>
 
   <section id="recognition">
-    <div class="section-index"><span class="n">04</span> — Recognition</div>
-    <div class="section-body">
-      <h2 class="reveal">Along the way.</h2>
-      <div class="recognition-list">
-        <div class="recognition-row reveal"><span class="title">Prod Champion</span><span class="org">Cerner</span><span class="year">2022</span></div>
-        <div class="recognition-row reveal"><span class="title">Manager Recognition</span><span class="org">Cerner</span><span class="year">2021</span></div>
-        <div class="recognition-row reveal"><span class="title">Star of the Week</span><span class="org">Cerner</span><span class="year">2020</span></div>
-        <div class="recognition-row reveal"><span class="title">Onsite Recognition Award</span><span class="org">EY</span><span class="year">2020</span></div>
-        <div class="recognition-row reveal"><span class="title">Eminence &amp; Excellence Award</span><span class="org">IBM</span><span class="year">2017</span></div>
+    <div class="section-row">
+      <div class="section-label">Recognition</div>
+      <div class="section-body">
+        <h2>Awards and recognition.</h2>
+        <div class="recognition-list">
+          <div class="recognition-row"><span class="title">Prod Champion</span><span class="meta">Cerner · 2022</span></div>
+          <div class="recognition-row"><span class="title">Manager Recognition</span><span class="meta">Cerner · 2021</span></div>
+          <div class="recognition-row"><span class="title">Star of the Week</span><span class="meta">Cerner · 2020</span></div>
+          <div class="recognition-row"><span class="title">Onsite Recognition Award</span><span class="meta">EY · 2020</span></div>
+          <div class="recognition-row"><span class="title">Eminence &amp; Excellence Award</span><span class="meta">IBM · 2017</span></div>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="contact">
-    <div class="section-index"><span class="n">05</span> — Contact</div>
-    <div class="section-body contact">
-      <h2 class="reveal">Let's talk.</h2>
-      <p class="reveal">Open to conversations about engineering leadership roles, full-stack opportunities, or just talking shop.</p>
-      <a class="contact-cta reveal" href="#" id="email-cta">Say hello <span class="arrow">→</span></a>
-      <div class="contact-secondary reveal">
-        <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <span>Bengaluru, India</span>
+    <div class="section-row">
+      <div class="section-label">Contact</div>
+      <div class="section-body contact">
+        <h2>Let's talk.</h2>
+        <p class="contact-text">Open to conversations about engineering leadership, full-stack development, or just talking shop.</p>
+        <div class="contact-links">
+          <a href="#" id="email-cta">Email</a>
+          <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </div>
   </section>
@@ -344,57 +310,11 @@
 <footer>
   <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
     <span>Sumit Kumar Pandit</span>
-    <span>Built &amp; maintained personally</span>
+    <span>Bengaluru, India</span>
   </div>
 </footer>
 
 <script>
-  // Terminal typing effect
-  (function () {
-    var lines = [
-      'whoami',
-      'sumit kumar pandit — senior software engineer, bengaluru',
-      'cat ./focus.txt',
-      'full-stack · technical leadership · mentoring'
-    ];
-    var el = document.getElementById('term-text');
-    var cursor = document.getElementById('term-cursor');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { el.textContent = '$ ' + lines.join('\n$ '); cursor.style.display = 'none'; return; }
-    var i = 0, j = 0, typing = true, lineIndex = 0;
-    var current = '';
-    function tick() {
-      var line = lines[lineIndex];
-      if (typing) {
-        if (j < line.length) { current += line[j++]; el.textContent = current; setTimeout(tick, 45); }
-        else { typing = false; setTimeout(tick, 900); }
-      } else {
-        if (lineIndex < lines.length - 1) {
-          current += '\n$ '; lineIndex++; j = 0; typing = true; el.textContent = current; setTimeout(tick, 300);
-        } else {
-          cursor.style.display = 'none';
-        }
-      }
-    }
-    el.textContent = '$ ';
-    current = '$ ';
-    // restart properly
-    current = ''; lineIndex = 0; j = 0; typing = true; el.textContent = '';
-    function run() {
-      var line = lines[lineIndex];
-      if (typing) {
-        if (j < line.length) { current += line[j++]; el.textContent = current; setTimeout(run, 45); }
-        else { typing = false; setTimeout(run, 900); }
-      } else {
-        if (lineIndex < lines.length - 1) { current += '\n$ '; lineIndex++; j = 0; typing = true; el.textContent = current; setTimeout(run, 300); }
-        else { cursor.style.display = 'none'; }
-      }
-    }
-    // initial prompt
-    current = '$ '; el.textContent = current; setTimeout(function(){ typing=true; run(); }, 400);
-  })();
-
-  // Lightly obfuscated mailto
   (function () {
     var u = "panditsumitkumar";
     var d = "gmail.com";
@@ -402,35 +322,6 @@
     link.setAttribute("href", "mailto:" + u + "@" + d);
   })();
 
-  // Theme toggle
-  (function () {
-    var btn = document.getElementById('theme-toggle');
-    function apply(theme) {
-      if (theme === 'light') document.documentElement.setAttribute('data-theme','light');
-      else document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('theme', theme);
-      var label = theme === 'light' ? 'Dark' : 'Light';
-      btn.textContent = label;
-      btn.setAttribute('aria-label', 'Switch to ' + label.toLowerCase() + ' theme');
-    }
-    var current = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-    var initLabel = current === 'light' ? 'Dark' : 'Light';
-    btn.textContent = initLabel;
-    btn.setAttribute('aria-label', 'Switch to ' + initLabel.toLowerCase() + ' theme');
-    btn.addEventListener('click', function () { apply(current === 'light' ? 'dark' : 'light'); current = current === 'light' ? 'dark' : 'light'; });
-  })();
-
-  // Mobile nav toggle
-  (function () {
-    var toggle = document.getElementById('nav-toggle');
-    var links = document.getElementById('nav-links');
-    toggle.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  })();
-
-  // Scroll reveals
   (function () {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.querySelectorAll('.reveal').forEach(function(e){ e.classList.add('in'); });
