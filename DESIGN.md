@@ -6,50 +6,65 @@
 web
 
 ## Visual World
-Engineering Blueprint — systematic, annotated, precise. The grid is the design. Deep navy on light blue-gray. Monospace for metadata, clean sans-serif for content. Every element earns its place.
+Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black ink, hairline rules, and one blue accent. Inter carries the reading; JetBrains Mono marks metadata, dates, and section labels. The hero is a single composed grid with the portrait as the only large image. Company logos are monochrome SVG marks that reveal brand color on hover. The career record is the centrepiece, not a decorative timeline.
 
 ## Color
-- Background: #F0F4F8 (light blue-gray, blueprint paper)
-- Surface: #FFFFFF (white panels)
-- Text: #1B2A4A (deep navy)
-- Text dim: #3A4F6F
-- Text muted: #5A6B8A
-- Line: #C8D2DE
-- Line light: #DCE3EB
-- Selection: #1B2A4A on #F0F4F8
+- Background: #F7F7F4 (warm neutral paper)
+- Surface: #FFFFFF (portrait frame, menu panel)
+- Text: #141412 (near-black)
+- Text secondary: #3D3D38
+- Text muted: #6F6F68
+- Line: #DEDED7
+- Line strong: #C7C7BF
+- Accent: #2F5BEA (blue)
+- Accent soft: #EDF1FF
+- Accent light: #A8BAFF (on the dark contact panel)
+- Selection: rgba(47, 91, 234, 0.18)
+- Contact panel: #141412 with #FFFFFF text
 
 ## Typography
-- Display/body: Manrope (300-800)
+- Display/body: Inter (400, 500, 600)
 - Mono: JetBrains Mono (400, 500)
-- Scale: 11px (labels), 12px (tags, meta), 13px (nav, role titles), 14px (body small), 15px (experience bullets), 16px (body), 17px (hero role), clamp(1.4-1.8rem) (section headings), clamp(3-5rem) (hero name)
-- Tracking: -0.03em on display, -0.02em on headings, -0.01em on nav name, 0.1-0.12em on uppercase labels
+- Hero name: clamp(44px, 6.2vw, 80px), line-height 0.95, tracking -0.055em. One line on desktop; “Sumit” / “Kumar Pandit” below 860px.
+- Section headings: clamp(30px, 3.2vw, 44px), line-height 1.05, tracking -0.045em.
+- Body: 16px / 1.55; secondary text 14–15px; lead clamp(20px, 1.6vw, 23px) / 1.38.
+- Labels: 11px JetBrains Mono, uppercase, tracking 0.08em.
+- Role titles: 21px / 1.25, weight 600, tracking -0.025em.
 
 ## Spacing
-- Section padding: 72px vertical
-- Grid gap: 40px (section row), 28-40px (skills grid)
-- Card/role padding: 28px vertical
-- Max content width: 1080px
-- Content max-width: 68-72ch
+- Wrap: min(1200px, 100% - 96px); gutters 48px desktop, 32px at 1024px, 24px at 860px, 20px at 560px.
+- Hero: 72px top / 80px bottom desktop; 48px / 64px mobile.
+- Sections: 96px vertical desktop; 64px mobile.
+- Experience rows: 40px vertical, 48px column gap; 32px vertical on mobile.
+- Section head: 48px bottom margin; 32px on mobile.
+- Content measure: 38ch lead, 34ch section note, 64ch body.
 
 ## Layout
-- Single column within max-width container
-- Section rows: 160px label column + 1fr content
-- Skills: auto-fill grid, minmax(180px, 1fr)
-- Experience: stacked roles with top borders
-- Recognition: flex rows with space-between
+- Hero: one grid, 1fr / 0.6fr, 80px column gap. Name and meta stack above the intro in the left column; the framed portrait spans both rows on the right. Below 860px it becomes a single column: name/meta, portrait, intro.
+- Experience: 160px aside (logo + tenure) and 1fr main (company label, role, outcome, bullets); 140px aside at 1024px; one column at 860px.
+- About: 1fr / 1.2fr, 80px gap; one column at 860px.
+- Skills: 200px label / 1fr value rows; stacked at 860px.
+- Recognition: 1.4fr / 1fr / 80px rows; 1fr auto at 860px.
+- Contact: 1.1fr / 1fr on ink; one column at 860px.
+- Footer: 1.4fr / 1fr / 1fr; two columns at 860px, one at 560px.
+- Nav: 72px desktop, 64px mobile; links collapse into a details menu at 860px.
 
 ## Components
-- Tags: 12px, 3px 8px padding, 1px border, white background
-- How I work box: white surface, 1px border, mono label
-- Role cards: top border, no nesting
-- Contact links: bottom border, hover darkens
+- Buttons: solid ink, 1px ink border, 48px min height, no radius, white text.
+- Links: 1px bottom rule with 2px offset; accent on hover.
+- Portrait: white surface, 1px border, 10px padding, square image.
+- Logos: SVG, 140×32 desktop, 120×28 at 860px, 110×26 at 560px. Monochrome at rest (brightness(0) + 70% opacity); brand colors on hover; brand colors on touch.
+- Menu: details/summary; panel with separators between links only, no divider before the first link.
+- Experience outcome: blue left rule and a short outcome line above the original bullets.
+- Awards: name / organization / year rows with hairline rules.
 
 ## Motion
-- Scroll reveal: opacity + translateY(8px), 0.5s ease, threshold 0.12
-- Respects prefers-reduced-motion
+- Hover and focus transitions: 0.15–0.2s cubic-bezier(0.16, 1, 0.3, 1).
+- No scroll reveal or entrance animation.
+- Smooth scrolling, disabled under prefers-reduced-motion.
 
 ## Accessibility
-- Focus-visible: 2px solid outline, 3px offset
-- Reduced motion support
-- Semantic HTML with ARIA labels
-- Color contrast: WCAG AA compliant
+- Focus-visible: 2px solid accent, 3px offset; white outline on the contact panel.
+- Reduced motion: smooth scroll off, transitions/animations reduced to 0.01ms.
+- Semantic landmarks, skip link, ARIA labels, and a real details/summary menu.
+- Text contrast meets WCAG AA; the dark contact panel uses white text.

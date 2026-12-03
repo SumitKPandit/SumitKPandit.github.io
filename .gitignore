@@ -1,0 +1,6 @@
+# Local design-review artifacts and screenshots
+.hallmark/
+directions/
+
+# macOS
+.DS_Store

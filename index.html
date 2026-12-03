@@ -3,135 +3,487 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23F0F4F8%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 text-anchor=%22middle%22 fill=%22%231B2A4A%22 font-family=%22sans-serif%22%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%232f5bea%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2217%22 text-anchor=%22middle%22 fill=%22%23ffffff%22 font-family=%22Inter,Arial,sans-serif%22 font-weight=%22600%22%3ES%3C/text%3E%3C/svg%3E">
 <title>Sumit Kumar Pandit</title>
-<meta name="description" content="Sumit Kumar Pandit — Senior Software Engineer and Engineering Manager, 11+ years in full-stack development.">
+<meta name="description" content="Sumit Kumar Pandit is a senior software engineer in Bengaluru with 11+ years of full-stack experience, now leading technical direction.">
 <link rel="canonical" href="https://sumitkpandit.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sumit Kumar Pandit">
-<meta property="og:description" content="Senior Software Engineer with 11+ years in full-stack development, transitioning into engineering management.">
+<meta property="og:description" content="Senior software engineer with 11+ years of full-stack experience, now leading technical direction in Bengaluru.">
 <meta property="og:url" content="https://sumitkpandit.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Sumit Kumar Pandit">
-<meta name="twitter:description" content="Senior Software Engineer with 11+ years in full-stack development.">
+<meta name="twitter:description" content="Senior software engineer with 11+ years of full-stack experience, now leading technical direction in Bengaluru.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #F0F4F8;
-    --surface: #FFFFFF;
-    --line: #C8D2DE;
-    --line-light: #DCE3EB;
-    --text: #1B2A4A;
-    --text-dim: #3A4F6F;
-    --text-muted: #5A6B8A;
-    --mono: 'JetBrains Mono', 'SF Mono', monospace;
-    --sans: 'Manrope', system-ui, -apple-system, sans-serif;
+/* Sumit Kumar Pandit · portfolio
+ * Modern minimal: neutral canvas, Inter + JetBrains Mono, blue accent.
+ * Career-first hero with portrait; one full experience record. */
+
+:root {
+  --bg: #f7f7f4;
+  --surface: #ffffff;
+  --ink: #141412;
+  --ink-2: #3d3d38;
+  --muted: #6f6f68;
+  --line: #deded7;
+  --line-strong: #c7c7bf;
+  --accent: #2f5bea;
+  --accent-soft: #edf1ff;
+  --accent-light: #a8baff;
+  --nav: 72px;
+  --wrap: 1200px;
+  --gutter: 48px;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: rgba(47, 91, 234, 0.18); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, p, dl, dd, dt { margin: 0; }
+ul, ol { margin: 0; padding: 0; }
+img { display: block; }
+.wrap { width: min(var(--wrap), calc(100% - var(--gutter) * 2)); margin-inline: auto; }
+
+.skip {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 14px;
+  transform: translateY(-160%);
+  transition: transform 0.2s var(--ease);
+}
+.skip:focus { transform: none; }
+
+/* Nav */
+.nav {
+  height: var(--nav);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  position: relative;
+  z-index: 20;
+}
+.nav__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.nav__brand { font-size: 15px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
+.nav__brand:hover { color: var(--accent); }
+.nav__links { display: flex; align-items: center; gap: 28px; font-size: 14px; color: var(--muted); }
+.nav__links a { transition: color 0.15s var(--ease); }
+.nav__links a:hover { color: var(--ink); }
+.nav__cta {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 16px;
+  background: var(--ink);
+  color: #fff !important;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.18s var(--ease);
+}
+.nav__cta:hover { background: #2b2b26; }
+.nav__menu { display: none; }
+.menu__summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+.menu__summary::-webkit-details-marker { display: none; }
+.menu__summary::after { content: "+"; font-size: 18px; line-height: 1; color: var(--muted); }
+.nav__menu[open] .menu__summary::after { content: "−"; }
+.menu__panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 16px 32px rgba(20, 20, 18, 0.07);
+  padding: 8px 20px 20px;
+  display: grid;
+}
+.menu__panel a { display: block; padding: 14px 0; font-size: 15px; }
+.menu__panel a + a { border-top: 1px solid var(--line); }
+.menu__panel a:hover { color: var(--accent); }
+
+/* Hero */
+.hero {
+  padding-block: 72px 80px;
+}
+.hero__top {
+  display: grid;
+  gap: 18px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.hero__name {
+  font-size: clamp(44px, 6.2vw, 80px);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.hero__meta { display: flex; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--muted); }
+.hero__meta span { display: inline-flex; align-items: center; white-space: nowrap; }
+.hero__meta span + span::before {
+  content: "";
+  width: 1px;
+  height: 12px;
+  background: var(--line-strong);
+  margin: 0 16px;
+}
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.6fr);
+  grid-template-areas:
+    "top portrait"
+    "intro portrait";
+  grid-template-rows: auto 1fr;
+  column-gap: 80px;
+  row-gap: 0;
+  align-items: stretch;
+}
+.hero__top { grid-area: top; }
+.hero__intro { grid-area: intro; display: flex; flex-direction: column; padding-top: 32px; }
+.hero__lead {
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  color: var(--ink-2);
+  max-width: 38ch;
+}
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 32px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+.btn:hover { background: #2b2b26; border-color: #2b2b26; }
+.btn:active { background: #3a3a34; border-color: #3a3a34; }
+.link-underline {
+  font-size: 14px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 2px;
+  transition: color 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+.link-underline:hover { color: var(--accent); border-color: var(--accent); }
+.hero__now { display: flex; align-items: baseline; gap: 10px; margin-top: auto; padding-top: 40px; font-size: 14px; color: var(--muted); max-width: 46ch; }
+.hero__now::before { content: ""; flex: none; width: 6px; height: 6px; background: var(--accent); transform: translateY(-2px); }
+.hero__portrait {
+  grid-area: portrait;
+  margin: 0;
+  align-self: start;
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.hero__portrait img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Shared section furniture */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 48px; margin-bottom: 48px; }
+.section-head h2 {
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 16ch;
+}
+.section-head__note { max-width: 34ch; font-size: 14px; line-height: 1.5; color: var(--muted); padding-bottom: 4px; }
+.experience .section-head h2 { max-width: 30ch; }
+
+/* Experience */
+.experience { border-top: 1px solid var(--line); padding-block: 96px; }
+.jobs { border-bottom: 1px solid var(--line); }
+.job {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 48px;
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.job__aside { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.job__logo { width: 140px; height: 32px; display: flex; align-items: center; }
+.job__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  filter: brightness(0) saturate(100%);
+  opacity: 0.7;
+  transition: filter 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+.job:hover .job__logo img,
+.job__logo:hover img { filter: none; opacity: 1; }
+.job__years { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: -0.02em; }
+.job__company {
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.job__main { min-width: 0; }
+.job__main h3 { font-size: 21px; line-height: 1.25; letter-spacing: -0.025em; font-weight: 600; }
+.job__outcome {
+  margin-top: 12px;
+  padding-left: 12px;
+  border-left: 2px solid var(--accent);
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: var(--ink);
+  max-width: 60ch;
+}
+.job__list { list-style: none; display: grid; gap: 10px; margin-top: 22px; }
+.job__list li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: 72ch;
+}
+.job__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 10px;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* About */
+.about {
+  padding-block: 96px;
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+.about__grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start; }
+.about__head h2 {
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  max-width: 12ch;
+}
+.about__body { display: grid; gap: 16px; }
+.about__lead { font-size: 22px; line-height: 1.4; letter-spacing: -0.02em; color: var(--ink); max-width: 40ch; }
+.about__body p:not(.about__lead) { color: var(--ink-2); max-width: 64ch; }
+.about__how { margin-top: 24px; }
+.about__how h3 {
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+.principles { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 32px; }
+.principles li {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+/* Skills */
+.skills { padding-block: 96px; }
+.skill-list { border-bottom: 1px solid var(--line); }
+.skill-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 32px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.skill-row dt { font-size: 14px; font-weight: 500; color: var(--muted); }
+.skill-row dd { font-size: 15px; color: var(--ink-2); }
+
+/* Recognition */
+.recognition { padding-block: 96px; border-top: 1px solid var(--line); }
+.awards { list-style: none; border-bottom: 1px solid var(--line); }
+.award {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 80px;
+  gap: 32px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  align-items: baseline;
+}
+.award__name { font-size: 15px; font-weight: 500; }
+.award__org { font-size: 14px; color: var(--muted); }
+.award__year { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: right; }
+
+/* Contact */
+.contact { background: var(--ink); color: #fff; padding-block: 96px; }
+.contact__inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: 80px; align-items: end; }
+.contact .eyebrow { color: var(--accent-light); }
+.contact h2 {
+  font-size: clamp(36px, 4.4vw, 60px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 600;
+}
+.contact__line { margin-top: 20px; max-width: 44ch; font-size: 16px; line-height: 1.55; color: #c9c9c1; }
+.contact__actions { display: grid; gap: 24px; justify-items: start; }
+.contact__email {
+  font-size: clamp(30px, 3.4vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 1px solid #4a4a44;
+  padding-bottom: 6px;
+  transition: color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+.contact__email:hover { color: var(--accent-light); border-color: var(--accent-light); }
+.contact__elsewhere { display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: #c9c9c1; }
+.contact__elsewhere a {
+  border-bottom: 1px solid #4a4a44;
+  padding-bottom: 2px;
+  transition: color 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+.contact__elsewhere a:hover { color: #fff; border-color: #fff; }
+.contact :focus-visible { outline-color: #fff; }
+.contact ::selection { background: #fff; color: var(--ink); }
+
+/* Footer */
+.footer { padding-block: 48px; border-top: 1px solid var(--line); }
+.footer__inner { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px; }
+.footer__name { display: inline-block; font-size: 15px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
+.footer__name:hover { color: var(--accent); }
+.footer__place { margin-top: 6px; font-size: 13px; color: var(--muted); }
+.footer__label {
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.footer__links { list-style: none; display: grid; gap: 8px; }
+.footer__links a { font-size: 13px; color: var(--ink-2); }
+.footer__links a:hover { color: var(--accent); }
+
+@media (max-width: 1024px) {
+  :root { --gutter: 32px; }
+  .hero__grid { column-gap: 48px; }
+  .job { grid-template-columns: 140px 1fr; gap: 40px; }
+  .about__grid { gap: 48px; }
+  .contact__inner { gap: 48px; }
+}
+
+@media (max-width: 860px) {
+  :root { --nav: 64px; --gutter: 24px; }
+  .nav__links { display: none; }
+  .nav__menu { display: block; }
+  .hero { padding-block: 48px 64px; }
+  .hero__name { white-space: normal; font-size: clamp(38px, 12vw, 60px); line-height: 1.02; }
+  .hero__first { display: block; }
+  .hero__rest { white-space: nowrap; }
+  .hero__meta { gap: 6px 16px; }
+  .hero__meta span + span::before { display: none; }
+  .hero__grid { display: flex; flex-direction: column; }
+  .hero__top { order: 0; }
+  .hero__portrait { order: 1; width: min(360px, 100%); margin-top: 32px; }
+  .hero__intro { order: 2; padding-top: 32px; }
+  .hero__lead { max-width: 44ch; }
+  .hero__now { margin-top: 32px; padding-top: 0; }
+  .section-head { display: block; margin-bottom: 32px; }
+  .section-head__note { margin-top: 12px; padding-bottom: 0; }
+  .experience, .about, .skills, .recognition, .contact { padding-block: 64px; }
+  .job { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+  .job__aside { flex-direction: row; align-items: center; gap: 16px; }
+  .job__logo { width: 120px; height: 28px; }
+  .job__years { margin-top: 0; }
+  .about__grid { grid-template-columns: 1fr; gap: 32px; }
+  .skill-row { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
+  .award { grid-template-columns: 1fr auto; gap: 4px 24px; }
+  .award__org { grid-column: 1; grid-row: 2; }
+  .award__year { grid-column: 2; grid-row: 1; }
+  .contact__inner { grid-template-columns: 1fr; gap: 40px; }
+  .contact__email { font-size: clamp(30px, 8vw, 44px); }
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer__brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 560px) {
+  :root { --gutter: 20px; }
+  .hero__portrait { width: min(280px, 100%); }
+  .hero__name { font-size: clamp(38px, 12vw, 56px); }
+  .hero__actions { gap: 16px 24px; }
+  .principles { grid-template-columns: 1fr; }
+  .job__logo { width: 110px; height: 26px; }
+  .footer__inner { grid-template-columns: 1fr; }
+  .footer__brand { grid-column: auto; }
+  .contact__email { font-size: clamp(28px, 9vw, 40px); }
+}
+
+@media (hover: none) {
+  .job__logo img { filter: none; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { animation: none !important; transition: none !important; }
-  }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
-
-  a { color: inherit; text-decoration: none; }
-  a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
-  ::selection { background: var(--text); color: var(--bg); }
-
-  /* LAYOUT */
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 48px; }
-  @media (max-width: 640px) { .wrap { padding: 0 24px; } }
-
-  /* NAV */
-  .nav { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
-  .nav-inner { max-width: 1080px; margin: 0 auto; padding: 16px 48px; display: flex; justify-content: space-between; align-items: center; }
-  @media (max-width: 640px) { .nav-inner { padding: 12px 24px; } }
-  .nav-name { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
-  .nav-links { display: flex; gap: 28px; list-style: none; }
-  .nav-links a { font-size: 13px; color: var(--text-dim); text-decoration: none; transition: color 0.15s; }
-  .nav-links a:hover { color: var(--text); }
-  @media (max-width: 640px) {
-    .nav-links { gap: 16px; }
-    .nav-links a { font-size: 12px; }
-  }
-
-  /* HERO */
-  .hero { padding: 100px 0 64px; }
-  .hero-name { font-size: clamp(3rem, 7vw, 5rem); font-weight: 700; line-height: 1.0; letter-spacing: -0.03em; max-width: 12ch; }
-  .hero-role { margin-top: 24px; font-size: 17px; color: var(--text-dim); max-width: 60ch; line-height: 1.7; }
-  .hero-role strong { color: var(--text); font-weight: 600; }
-  .hero-meta { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px 32px; font-size: 13px; color: var(--text-muted); font-family: var(--mono); }
-  .hero-meta a { color: var(--text-dim); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: color 0.15s, border-color 0.15s; }
-  .hero-meta a:hover { color: var(--text); border-color: var(--text); }
-
-  /* SECTIONS */
-  section { padding: 72px 0; border-top: 1px solid var(--line); }
-  .section-row { display: grid; grid-template-columns: 160px 1fr; gap: 40px; }
-  @media (max-width: 720px) { .section-row { grid-template-columns: 1fr; gap: 16px; } }
-  .section-label { font-family: var(--mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; padding-top: 6px; }
-  .section-body h2 { font-size: clamp(1.4rem, 2.5vw, 1.8rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 24px; }
-  .section-body p { max-width: 68ch; color: var(--text-dim); font-size: 16px; line-height: 1.75; }
-  .section-body p + p { margin-top: 16px; }
-  .section-body strong { color: var(--text); font-weight: 600; }
-
-  /* ABOUT */
-  .how-i-work { margin-top: 32px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); font-size: 13px; line-height: 1.7; color: var(--text-dim); max-width: 68ch; }
-  .how-i-work .label { font-family: var(--mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; display: block; }
-
-  /* EXPERIENCE */
-  .role { padding: 28px 0; border-top: 1px solid var(--line-light); }
-  .role:first-child { border-top: none; padding-top: 0; }
-  .role-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 2px; }
-  .role-company { font-size: 17px; font-weight: 600; }
-  .role-dates { font-family: var(--mono); font-size: 11px; color: var(--text-muted); }
-  .role-title { font-size: 13px; color: var(--text-dim); margin-bottom: 12px; }
-  .role ul { list-style: none; max-width: 72ch; }
-  .role li { position: relative; padding-left: 14px; margin-bottom: 6px; color: var(--text-dim); font-size: 15px; line-height: 1.7; }
-  .role li::before { content: "—"; position: absolute; left: 0; color: var(--text-muted); font-size: 11px; top: 2px; }
-  .role li:last-child { margin-bottom: 0; }
-
-  /* SKILLS */
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 28px 40px; }
-  .skill-group dt { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 8px; font-family: var(--mono); }
-  .skill-group dd { display: flex; flex-wrap: wrap; gap: 4px 6px; }
-  .tag { font-size: 12px; color: var(--text); padding: 3px 8px; border: 1px solid var(--line); background: var(--surface); }
-
-  /* RECOGNITION */
-  .recognition-list { display: flex; flex-direction: column; }
-  .recognition-row { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line-light); gap: 16px; flex-wrap: wrap; }
-  .recognition-row:first-child { border-top: none; padding-top: 0; }
-  .recognition-row .title { font-size: 14px; font-weight: 500; }
-  .recognition-row .meta { font-size: 12px; color: var(--text-muted); font-family: var(--mono); }
-
-  /* CONTACT */
-  .contact-text { max-width: 56ch; font-size: 16px; color: var(--text-dim); margin-bottom: 24px; line-height: 1.7; }
-  .contact-links { display: flex; gap: 20px; flex-wrap: wrap; }
-  .contact-links a { font-size: 14px; font-weight: 500; color: var(--text); border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color 0.15s; }
-  .contact-links a:hover { border-color: var(--text); }
-
-  /* FOOTER */
-  footer { padding: 32px 0; border-top: 1px solid var(--line); font-size: 11px; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: var(--mono); letter-spacing: 0.05em; }
-
-  /* REVEAL */
-  .reveal { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; }
-  }
+}
 </style>
 <script type="application/ld+json">
 {
@@ -147,157 +499,248 @@
 </head>
 <body>
 
-<nav class="nav">
-  <div class="nav-inner">
-    <span class="nav-name">Sumit Kumar Pandit</span>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="nav__brand" href="#main" aria-label="Sumit Kumar Pandit, home">Sumit Kumar Pandit</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#recognition">Recognition</a>
+      <a class="nav__cta" href="#contact">Contact</a>
+    </nav>
+    <details class="nav__menu menu">
+      <summary class="menu__summary">Menu</summary>
+      <nav class="menu__panel" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
   </div>
-</nav>
+</header>
 
-<main class="wrap">
+<main id="main">
 
-  <section class="hero">
-    <h1 class="hero-name">Sumit Kumar Pandit</h1>
-    <p class="hero-role">Building client-facing applications end to end — from architecture through production. <strong>11+ years</strong> across SaaS, healthcare, consulting, and enterprise. Currently leading technical direction for a cross-functional team at Onclusive.</p>
-    <div class="hero-meta">
-      <span>Bengaluru, India</span>
-      <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
-      <a href="#contact">Email</a>
+  <section class="hero wrap" aria-labelledby="hero-name">
+    <div class="hero__grid">
+      <div class="hero__top">
+        <h1 class="hero__name" id="hero-name"><span class="hero__first">Sumit</span> <span class="hero__rest">Kumar Pandit</span></h1>
+        <p class="hero__meta">
+          <span>Bengaluru, India</span>
+          <span>11+ years</span>
+          <span>Full-stack and technical direction</span>
+        </p>
+      </div>
+
+      <div class="hero__intro">
+        <p class="hero__lead">11+ years of full-stack work, now leading technical direction.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contact">Start a conversation</a>
+          <a class="link-underline" href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link-underline" href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="hero__now">Currently owning technical direction at Onclusive India.</p>
+      </div>
+
+      <figure class="hero__portrait">
+        <img src="assets/sumit-profile.jpg" alt="Portrait of Sumit Kumar Pandit" width="900" height="900" fetchpriority="high" decoding="async">
+      </figure>
     </div>
   </section>
 
-  <section id="about">
-    <div class="section-row">
-      <div class="section-label">About</div>
-      <div class="section-body">
-        <h2>Building things that hold up under real usage.</h2>
-        <p>I build full-stack applications from concept to production. My background spans consumer-facing SaaS at Onclusive, healthcare systems at Cerner, database engineering at EY, and large-scale SAP implementations at IBM. Mentoring has been a constant thread through all of it.</p>
-        <p>For the past two years I've been running technical direction and sprint planning in a de facto Team Lead capacity, ahead of a formal move into engineering management.</p>
-        <div class="how-i-work">
-          <span class="label">How I work</span>
-          Ship small, measure, iterate. Prefer boring tech that scales over clever tech that doesn't. Review code like a teacher, not a gatekeeper. Mentor over manage.
+  <section class="experience" id="experience" aria-labelledby="record-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Experience</p>
+          <h2 id="record-title">Four companies, one throughline.</h2>
+        </div>
+        <p class="section-head__note">From SAP implementations to a flagship SaaS platform.</p>
+      </div>
+
+      <div class="jobs">
+        <article class="job" id="onclusive">
+          <div class="job__aside">
+            <div class="job__logo"><img src="assets/logos/onclusive.svg" alt="" loading="lazy"></div>
+            <p class="job__years">2022 to present</p>
+          </div>
+          <div class="job__main">
+            <p class="job__company">Onclusive India</p>
+            <h3>Senior Software Engineer, de facto Team Lead</h3>
+            <p class="job__outcome">Flagship platform shipped; technical direction owned.</p>
+            <ul class="job__list">
+              <li>Own technical direction, sprint planning, and delivery quality for a cross-functional team.</li>
+              <li>Architected and shipped Onclusive 360, the company’s flagship self-serve media monitoring platform.</li>
+              <li>Delivered the Editorial Tool end to end, from design through production launch.</li>
+              <li>Driving the Unified Product initiative, consolidating Onclusive’s suite into a single platform.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job" id="cerner">
+          <div class="job__aside">
+            <div class="job__logo"><img src="assets/logos/cerner.svg" alt="" loading="lazy"></div>
+            <p class="job__years">2020 to 2022</p>
+          </div>
+          <div class="job__main">
+            <p class="job__company">Cerner Corporation</p>
+            <h3>Senior Software Engineer</h3>
+            <p class="job__outcome">Patient portal feature controls delivered end to end.</p>
+            <ul class="job__list">
+              <li>Designed and delivered end-to-end software enhancements across analysis, design, coding, and testing.</li>
+              <li>Built the workflow for enabling and disabling health record features on the patient portal.</li>
+              <li>Provided architecture guidance and led process-improvement initiatives.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job" id="ey">
+          <div class="job__aside">
+            <div class="job__logo"><img src="assets/logos/ey.svg" alt="" loading="lazy"></div>
+            <p class="job__years">2018 to 2020</p>
+          </div>
+          <div class="job__main">
+            <p class="job__company">EY GDS India</p>
+            <h3>Consultant</h3>
+            <p class="job__outcome">Core database procedures made 60% faster.</p>
+            <ul class="job__list">
+              <li>Improved core database procedure performance by 60% through SQLScript optimization.</li>
+              <li>Delivered technical designs and unit-tested code against functional specs.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job" id="ibm">
+          <div class="job__aside">
+            <div class="job__logo"><img src="assets/logos/ibm.svg" alt="" loading="lazy"></div>
+            <p class="job__years">2014 to 2018</p>
+          </div>
+          <div class="job__main">
+            <p class="job__company">IBM India</p>
+            <h3>Associate to Senior System Engineer</h3>
+            <p class="job__outcome">SAP implementations for three global brands.</p>
+            <ul class="job__list">
+              <li>Contributed to SAP implementation projects for Matthews International, Tapestry, and Zalora.</li>
+              <li>Developed RICEF objects across MM, PP, PS, OTC, RTR, and RTC modules.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about__grid">
+      <div class="about__head">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">Boring tech, careful work.</h2>
+      </div>
+      <div class="about__body">
+        <p class="about__lead">Building things that hold up under real usage.</p>
+        <p>I build full-stack applications from concept to production.</p>
+        <p>My background spans consumer SaaS at Onclusive, healthcare at Cerner, database engineering at EY, and large-scale SAP implementations at IBM. Mentoring has been a constant thread through all of it.</p>
+        <p>Since 2022, I have run technical direction and sprint planning as a de facto Team Lead, ahead of a formal move into engineering management.</p>
+        <div class="about__how">
+          <h3>How I work</h3>
+          <ul class="principles">
+            <li>Ship small, measure, iterate.</li>
+            <li>Prefer boring tech that scales over clever tech that doesn’t.</li>
+            <li>Review code like a teacher, not a gatekeeper.</li>
+            <li>Mentor over manage.</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="experience">
-    <div class="section-row">
-      <div class="section-label">Experience</div>
-      <div class="section-body">
-        <h2>Four companies, one throughline.</h2>
-        <div class="role">
-          <div class="role-header">
-            <span class="role-company">Onclusive India</span>
-            <span class="role-dates">2022 — Present</span>
-          </div>
-          <div class="role-title">Senior Software Engineer (de facto Team Lead)</div>
-          <ul>
-            <li>Own technical direction, sprint planning, and delivery quality for a cross-functional team.</li>
-            <li>Architected and shipped Onclusive 360, the company's flagship self-serve media monitoring platform.</li>
-            <li>Delivered the Editorial Tool end to end — from design through production launch.</li>
-            <li>Driving the Unified Product initiative, consolidating Onclusive's suite into a single platform.</li>
-          </ul>
+  <section class="skills" id="skills" aria-labelledby="practice-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Skills</p>
+          <h2 id="practice-title">The stack, end to end.</h2>
         </div>
-        <div class="role">
-          <div class="role-header">
-            <span class="role-company">Cerner Corporation</span>
-            <span class="role-dates">2020 — 2022</span>
-          </div>
-          <div class="role-title">Senior Software Engineer</div>
-          <ul>
-            <li>Designed and delivered end-to-end software enhancements across analysis, design, coding, and testing.</li>
-            <li>Built the workflow for enabling/disabling health record features on the patient portal.</li>
-            <li>Provided architecture guidance and led process-improvement initiatives.</li>
-          </ul>
-        </div>
-        <div class="role">
-          <div class="role-header">
-            <span class="role-company">EY GDS India</span>
-            <span class="role-dates">2018 — 2020</span>
-          </div>
-          <div class="role-title">Consultant</div>
-          <ul>
-            <li>Improved core database procedure performance by 60% through SQLScript optimization.</li>
-            <li>Delivered technical designs and unit-tested code against functional specs.</li>
-          </ul>
-        </div>
-        <div class="role">
-          <div class="role-header">
-            <span class="role-company">IBM India</span>
-            <span class="role-dates">2014 — 2018</span>
-          </div>
-          <div class="role-title">Associate → Senior System Engineer</div>
-          <ul>
-            <li>Contributed to SAP implementation projects for Matthews International, Tapestry, and Zalora.</li>
-            <li>Developed RICEF objects across MM, PP, PS, OTC, RTR, and RTC modules.</li>
-          </ul>
-        </div>
+        <p class="section-head__note">The tools I reach for, from interface to database.</p>
       </div>
+      <dl class="skill-list">
+        <div class="skill-row">
+          <dt>Languages</dt>
+          <dd>JavaScript, TypeScript, Python, Ruby</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Frontend</dt>
+          <dd>React, Redux, Vue, Nuxt, Vite, SASS</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Backend and APIs</dt>
+          <dd>Node.js, Ruby on Rails, NestJS, REST APIs</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Data and tools</dt>
+          <dd>MySQL, Git, Jenkins, Jest, Docker</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Leadership</dt>
+          <dd>Technical direction, sprint planning, mentoring, architecture reviews</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="section-row">
-      <div class="section-label">Skills</div>
-      <div class="section-body">
-        <h2>The stack, end to end.</h2>
-        <dl class="skills-grid">
-          <div class="skill-group">
-            <dt>Languages</dt>
-            <dd><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Ruby</span></dd>
-          </div>
-          <div class="skill-group">
-            <dt>Frontend</dt>
-            <dd><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Vue</span><span class="tag">Nuxt</span><span class="tag">Vite</span><span class="tag">SASS</span></dd>
-          </div>
-          <div class="skill-group">
-            <dt>Backend</dt>
-            <dd><span class="tag">Node.js</span><span class="tag">Ruby on Rails</span><span class="tag">NestJS</span><span class="tag">REST APIs</span></dd>
-          </div>
-          <div class="skill-group">
-            <dt>Data & tools</dt>
-            <dd><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">Jenkins</span><span class="tag">Jest</span><span class="tag">Docker</span></dd>
-          </div>
-          <div class="skill-group">
-            <dt>Leadership</dt>
-            <dd><span class="tag">Technical direction</span><span class="tag">Sprint planning</span><span class="tag">Mentoring</span><span class="tag">Architecture reviews</span></dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section id="recognition">
-    <div class="section-row">
-      <div class="section-label">Recognition</div>
-      <div class="section-body">
-        <h2>Awards and recognition.</h2>
-        <div class="recognition-list">
-          <div class="recognition-row"><span class="title">Prod Champion</span><span class="meta">Cerner · 2022</span></div>
-          <div class="recognition-row"><span class="title">Manager Recognition</span><span class="meta">Cerner · 2021</span></div>
-          <div class="recognition-row"><span class="title">Star of the Week</span><span class="meta">Cerner · 2020</span></div>
-          <div class="recognition-row"><span class="title">Onsite Recognition Award</span><span class="meta">EY · 2020</span></div>
-          <div class="recognition-row"><span class="title">Eminence &amp; Excellence Award</span><span class="meta">IBM · 2017</span></div>
+  <section class="recognition" id="recognition" aria-labelledby="recognition-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Recognition</p>
+          <h2 id="recognition-title">Awards and recognition.</h2>
         </div>
+        <p class="section-head__note">Five awards across Cerner, EY, and IBM.</p>
       </div>
+      <ul class="awards">
+        <li class="award">
+          <span class="award__name">Prod Champion</span>
+          <span class="award__org">Cerner</span>
+          <span class="award__year">2022</span>
+        </li>
+        <li class="award">
+          <span class="award__name">Manager Recognition</span>
+          <span class="award__org">Cerner</span>
+          <span class="award__year">2021</span>
+        </li>
+        <li class="award">
+          <span class="award__name">Star of the Week</span>
+          <span class="award__org">Cerner</span>
+          <span class="award__year">2020</span>
+        </li>
+        <li class="award">
+          <span class="award__name">Onsite Recognition Award</span>
+          <span class="award__org">EY</span>
+          <span class="award__year">2020</span>
+        </li>
+        <li class="award">
+          <span class="award__name">Eminence &amp; Excellence Award</span>
+          <span class="award__org">IBM</span>
+          <span class="award__year">2017</span>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section id="contact">
-    <div class="section-row">
-      <div class="section-label">Contact</div>
-      <div class="section-body contact">
-        <h2>Let's talk.</h2>
-        <p class="contact-text">Open to conversations about engineering leadership, full-stack development, or just talking shop.</p>
-        <div class="contact-links">
-          <a href="#" id="email-cta">Email</a>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__inner">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p class="contact__line">Open to conversations about engineering leadership or full-stack development.</p>
+      </div>
+      <div class="contact__actions">
+        <a class="contact__email" href="#" id="email-cta">Email Sumit</a>
+        <div class="contact__elsewhere">
           <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
         </div>
@@ -307,10 +750,29 @@
 
 </main>
 
-<footer>
-  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
-    <span>Sumit Kumar Pandit</span>
-    <span>Bengaluru, India</span>
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="footer__name" href="#main">Sumit Kumar Pandit</a>
+      <p class="footer__place">Bengaluru, India</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="footer__label">Index</p>
+      <ul class="footer__links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="footer__label">Elsewhere</p>
+      <ul class="footer__links">
+        <li><a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
   </div>
 </footer>
 
@@ -319,18 +781,13 @@
     var u = "panditsumitkumar";
     var d = "gmail.com";
     var link = document.getElementById("email-cta");
-    link.setAttribute("href", "mailto:" + u + "@" + d);
-  })();
-
-  (function () {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.querySelectorAll('.reveal').forEach(function(e){ e.classList.add('in'); });
-      return;
-    }
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(function(e){ io.observe(e); });
+    if (link) link.setAttribute("href", "mailto:" + u + "@" + d);
+    document.querySelectorAll(".menu__panel a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        var menu = a.closest("details");
+        if (menu) menu.removeAttribute("open");
+      });
+    });
   })();
 </script>
 

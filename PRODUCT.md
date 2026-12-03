@@ -21,8 +21,8 @@ A senior engineer who builds things that hold up under real usage, mentors like 
 ## Operating Context
 
 - Single-page portfolio hosted on GitHub Pages (static HTML/CSS/JS, no build step).
-- Sections: Hero, About, Experience (4 companies), Skills, Recognition, Contact.
-- Dark/light theme toggle. Mobile responsive.
+- Sections: Hero, Experience (4 companies), About, Skills, Recognition, Contact.
+- Mobile responsive; no theme toggle.
 - One blog post exists in src/posts/ but is not linked from the site.
 
 ## Capabilities and Constraints
@@ -37,7 +37,7 @@ A senior engineer who builds things that hold up under real usage, mentors like 
 
 - Name: Sumit Kumar Pandit
 - Location: Bengaluru, India
-- Accent color: warm gold (#C9A15F) on dark background (#0E0F13) — current palette, may change in redesign.
+- Accent color: blue (#2F5BEA) on warm neutral paper (#F7F7F4).
 - Tagline: "Building things that hold up under real usage."
 - How I work: ship small, measure, iterate. prefer boring tech that scales. review code like a teacher, not a gatekeeper. mentor > manage.
 
@@ -47,7 +47,8 @@ A senior engineer who builds things that hold up under real usage, mentors like 
 - 5 recognition awards with org and year.
 - Skill groups: Languages, Frontend, Backend & APIs, Data & tools, Leadership.
 - One blog post (Advaita Vedanta) in src/posts/, not linked.
-- No professional photo, no project screenshots, no testimonials.
+- One professional portrait (assets/sumit-profile.jpg) and four company logo SVGs (assets/logos/).
+- No project screenshots or testimonials.
 
 ## Product Principles
 
