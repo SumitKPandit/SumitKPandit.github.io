@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%232f5bea%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2217%22 text-anchor=%22middle%22 fill=%22%23ffffff%22 font-family=%22Inter,Arial,sans-serif%22 font-weight=%22600%22%3ES%3C/text%3E%3C/svg%3E">
+<title>{% if title %}{% if (title | length) + 3 + (site.name | length) <= 70 %}{{ title }} — {{ site.name }}{% else %}{{ title }}{% endif %}{% else %}{{ site.name }} — Engineering leadership in the AI age{% endif %}</title>
+<meta name="description" content="{{ description or site.description }}">
+{% if not noindex %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="{{ ogType or 'website' }}">
+<meta property="og:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}">
+<meta name="twitter:description" content="{{ description or site.description }}">
+<meta name="twitter:image" content="{{ site.url }}/assets/og.png">{% endif %}
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }} — Writing" href="{{ site.url }}/blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/blog.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="site-header__brand" href="/">Sumit Kumar Pandit</a>
+    <nav class="site-header__links" aria-label="Primary">
+      <a href="/blog/">Writing</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#about">About</a>
+      <a class="site-header__cta" href="/#contact">Contact</a>
+    </nav>
+    <details class="site-menu">
+      <summary>Menu</summary>
+      <nav aria-label="Mobile">
+        <a href="/blog/">Writing</a>
+        <a href="/#experience">Experience</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="site-footer__name" href="/">Sumit Kumar Pandit</a>
+      <p>Bengaluru, India</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="site-footer__label">Index</p>
+      <ul>
+        <li><a href="/blog/">Writing</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="site-footer__label">Elsewhere</p>
+      <ul>
+        <li><a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="/blog/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

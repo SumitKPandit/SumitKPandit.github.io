@@ -1,19 +1,27 @@
+---
+layout: false
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%232f5bea%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2217%22 text-anchor=%22middle%22 fill=%22%23ffffff%22 font-family=%22Inter,Arial,sans-serif%22 font-weight=%22600%22%3ES%3C/text%3E%3C/svg%3E">
-<title>Sumit Kumar Pandit</title>
-<meta name="description" content="Sumit Kumar Pandit is a senior software engineer in Bengaluru with 11+ years of full-stack experience, now leading technical direction.">
+<title>Sumit Kumar Pandit — Engineering leadership in the AI age</title>
+<meta name="description" content="Engineering leader in Bengaluru with 11+ years in full-stack software. Writing about teams that ship with AI, careful code review, and the move into management.">
 <link rel="canonical" href="https://sumitkpandit.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sumit Kumar Pandit">
-<meta property="og:description" content="Senior software engineer with 11+ years of full-stack experience, now leading technical direction in Bengaluru.">
+<meta property="og:title" content="Sumit Kumar Pandit — Engineering leadership in the AI age">
+<meta property="og:description" content="Engineering leader in Bengaluru with 11+ years in full-stack software. Writing about teams that ship with AI, careful code review, and the move into management.">
 <meta property="og:url" content="https://sumitkpandit.com/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Sumit Kumar Pandit">
-<meta name="twitter:description" content="Senior software engineer with 11+ years of full-stack experience, now leading technical direction in Bengaluru.">
+<meta property="og:image" content="https://sumitkpandit.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sumit Kumar Pandit — Engineering leadership in the AI age">
+<meta name="twitter:description" content="Engineering leader in Bengaluru with 11+ years in full-stack software. Writing about teams that ship with AI, careful code review, and the move into management.">
+<meta name="twitter:image" content="https://sumitkpandit.com/assets/og.png">
+<link rel="alternate" type="application/rss+xml" title="Sumit Kumar Pandit — Writing" href="https://sumitkpandit.com/blog/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -176,6 +184,7 @@ img { display: block; }
   color: var(--ink-2);
   max-width: 38ch;
 }
+.hero__sub { margin-top: 16px; font-size: 15px; line-height: 1.55; color: var(--muted); max-width: 50ch; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 32px; }
 .btn {
   display: inline-flex;
@@ -339,6 +348,38 @@ img { display: block; }
   color: var(--ink-2);
 }
 
+/* Writing */
+.writing { padding-block: 96px; }
+.writing .section-head h2 { max-width: 20ch; }
+.writing__list { border-top: 1px solid var(--line); }
+.writing__item {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 8px 32px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.writing__date {
+  padding-top: 5px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.writing__title {
+  font-size: 21px;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  transition: color 0.15s var(--ease);
+}
+.writing__desc { grid-column: 2; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 64ch; }
+.writing__item:hover .writing__title { color: var(--accent); }
+.writing__all { margin-top: 28px; }
+
 /* Skills */
 .skills { padding-block: 96px; }
 .skill-list { border-bottom: 1px solid var(--line); }
@@ -444,12 +485,14 @@ img { display: block; }
   .hero__now { margin-top: 32px; padding-top: 0; }
   .section-head { display: block; margin-bottom: 32px; }
   .section-head__note { margin-top: 12px; padding-bottom: 0; }
-  .experience, .about, .skills, .recognition, .contact { padding-block: 64px; }
+  .experience, .about, .writing, .skills, .recognition, .contact { padding-block: 64px; }
   .job { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
   .job__aside { flex-direction: row; align-items: center; gap: 16px; }
   .job__logo { width: 120px; height: 28px; }
   .job__years { margin-top: 0; }
   .about__grid { grid-template-columns: 1fr; gap: 32px; }
+  .writing__item { grid-template-columns: 1fr; gap: 8px; }
+  .writing__desc { grid-column: 1; }
   .skill-row { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
   .award { grid-template-columns: 1fr auto; gap: 4px 24px; }
   .award__org { grid-column: 1; grid-row: 2; }
@@ -490,9 +533,12 @@ img { display: block; }
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sumit Kumar Pandit",
-  "jobTitle": "Senior Software Engineer",
+  "jobTitle": "Engineering leader",
+  "description": "Engineering leader in Bengaluru with 11+ years in full-stack software, writing about AI-augmented teams and the move into engineering management.",
   "url": "https://sumitkpandit.com/",
+  "image": "https://sumitkpandit.com/assets/sumit-profile.jpg",
   "sameAs": ["https://linkedin.com/in/sumitkpandit", "https://github.com/sumitkpandit"],
+  "knowsAbout": ["Engineering management", "AI-assisted software development", "Full-stack engineering", "Technical leadership"],
   "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}
 }
 </script>
@@ -507,15 +553,17 @@ img { display: block; }
     <nav class="nav__links" aria-label="Primary">
       <a href="#experience">Experience</a>
       <a href="#about">About</a>
+      <a href="/blog/">Writing</a>
       <a href="#skills">Skills</a>
       <a href="#recognition">Recognition</a>
       <a class="nav__cta" href="#contact">Contact</a>
     </nav>
     <details class="nav__menu menu">
       <summary class="menu__summary">Menu</summary>
-      <nav class="menu__panel" aria-label="Primary">
+      <nav class="menu__panel" aria-label="Mobile">
         <a href="#experience">Experience</a>
         <a href="#about">About</a>
+        <a href="/blog/">Writing</a>
         <a href="#skills">Skills</a>
         <a href="#recognition">Recognition</a>
         <a href="#contact">Contact</a>
@@ -533,18 +581,20 @@ img { display: block; }
         <p class="hero__meta">
           <span>Bengaluru, India</span>
           <span>11+ years</span>
-          <span>Full-stack and technical direction</span>
+          <span>Engineering leadership in the AI age</span>
         </p>
       </div>
 
       <div class="hero__intro">
-        <p class="hero__lead">11+ years of full-stack work, now leading technical direction.</p>
+        <p class="hero__lead">I lead a team that ships with AI — without lowering the bar.</p>
+        <p class="hero__sub">Eleven years of full-stack work, now running technical direction and delivery at Onclusive. Writing about AI-augmented teams, careful review, and the move into management.</p>
         <div class="hero__actions">
-          <a class="btn" href="#contact">Start a conversation</a>
+          <a class="btn" href="/blog/">Read the writing</a>
+          <a class="link-underline" href="#contact">Start a conversation</a>
           <a class="link-underline" href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
           <a class="link-underline" href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
         </div>
-        <p class="hero__now">Currently owning technical direction at Onclusive India.</p>
+        <p class="hero__now">Leading technical direction at Onclusive India · moving into engineering management.</p>
       </div>
 
       <figure class="hero__portrait">
@@ -642,19 +692,43 @@ img { display: block; }
       </div>
       <div class="about__body">
         <p class="about__lead">Building things that hold up under real usage.</p>
-        <p>I build full-stack applications from concept to production.</p>
+        <p>I have spent eleven years building full-stack applications from concept to production.</p>
         <p>My background spans consumer SaaS at Onclusive, healthcare at Cerner, database engineering at EY, and large-scale SAP implementations at IBM. Mentoring has been a constant thread through all of it.</p>
-        <p>Since 2022, I have run technical direction and sprint planning as a de facto Team Lead, ahead of a formal move into engineering management.</p>
+        <p>Since 2022, I have run technical direction, sprint planning, and delivery quality for a cross-functional team at Onclusive — a de facto team lead ahead of a formal move into engineering management.</p>
+        <p>AI is part of how I work now. I care about using it to remove toil, not to skip judgment: clear specs, small changes, careful review, and engineers who can explain what the machine produced.</p>
         <div class="about__how">
           <h3>How I work</h3>
           <ul class="principles">
             <li>Ship small, measure, iterate.</li>
             <li>Prefer boring tech that scales over clever tech that doesn’t.</li>
+            <li>Use AI for leverage, not as a substitute for judgment.</li>
             <li>Review code like a teacher, not a gatekeeper.</li>
             <li>Mentor over manage.</li>
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="writing" id="writing" aria-labelledby="writing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Writing</p>
+          <h2 id="writing-title">Notes from the middle of the shift.</h2>
+        </div>
+        <p class="section-head__note">Engineering leadership, AI-augmented teams, and shipping software that holds up.</p>
+      </div>
+      <div class="writing__list">
+        {% for post in collections.posts | eleventyFeedHead(2) %}
+        <a class="writing__item" href="{{ post.url }}">
+          <span class="writing__date">{{ post.date | readableDate }}</span>
+          <span class="writing__title">{{ post.data.title }}</span>
+          <span class="writing__desc">{{ post.data.description }}</span>
+        </a>
+        {% endfor %}
+      </div>
+      <p class="writing__all"><a class="link-underline" href="/blog/">All writing</a></p>
     </div>
   </section>
 
@@ -686,7 +760,7 @@ img { display: block; }
         </div>
         <div class="skill-row">
           <dt>Leadership</dt>
-          <dd>Technical direction, sprint planning, mentoring, architecture reviews</dd>
+          <dd>Technical direction, sprint planning, mentoring, architecture reviews, AI-assisted delivery</dd>
         </div>
       </dl>
     </div>
@@ -736,7 +810,7 @@ img { display: block; }
       <div>
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Let’s talk.</h2>
-        <p class="contact__line">Open to conversations about engineering leadership or full-stack development.</p>
+        <p class="contact__line">Open to conversations about engineering leadership, AI-augmented teams, or full-stack delivery.</p>
       </div>
       <div class="contact__actions">
         <a class="contact__email" href="#" id="email-cta">Email Sumit</a>
@@ -761,6 +835,7 @@ img { display: block; }
       <ul class="footer__links">
         <li><a href="#experience">Experience</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="/blog/">Writing</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#recognition">Recognition</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -771,6 +846,7 @@ img { display: block; }
       <ul class="footer__links">
         <li><a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="/blog/feed.xml">RSS</a></li>
       </ul>
     </div>
   </div>

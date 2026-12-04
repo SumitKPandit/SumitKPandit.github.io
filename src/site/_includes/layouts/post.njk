@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+---
+<article class="post">
+  <header class="post__header">
+    <div class="wrap post__header-inner">
+      <p class="eyebrow">Writing</p>
+      <h1>{{ title }}</h1>
+      {% if description %}<p class="post__dek">{{ description }}</p>{% endif %}
+      <p class="post__meta"><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time> · {{ content | readingTime }} min read</p>
+    </div>
+  </header>
+  <div class="wrap post__body">
+    {{ content | safe }}
+  </div>
+  <footer class="wrap post__footer">
+    <a class="link-underline" href="/blog/">← All writing</a>
+  </footer>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ title | dump | safe }},
+  "description": {{ description | dump | safe }},
+  "datePublished": "{{ page.date | htmlDateString }}",
+  "dateModified": "{{ page.date | htmlDateString }}",
+  "author": {"@type": "Person", "name": "Sumit Kumar Pandit", "url": "{{ site.url }}/"},
+  "publisher": {"@type": "Person", "name": "Sumit Kumar Pandit", "url": "{{ site.url }}/"},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "{{ site.url }}{{ page.url }}"},
+  "image": "{{ site.url }}/assets/og.png",
+  "url": "{{ site.url }}{{ page.url }}"
+}
+</script>
