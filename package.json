@@ -1,0 +1,29 @@
+{
+  "name": "sumitkpandit.com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal site and writing for Sumit Kumar Pandit.",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "check:html": "html-validate \"_site/**/*.html\"",
+    "check:seo": "python3 scripts/check_site.py",
+    "check:links": "linkinator _site --recurse --skip \"https://sumitkpandit\\.com|linkedin\\.com|github\\.com|fonts\\.googleapis\\.com|fonts\\.gstatic\\.com\"",
+    "check:a11y": "node scripts/a11y.mjs",
+    "check:lighthouse": "lhci autorun",
+    "check:md": "markdownlint-cli2 \"src/site/**/*.md\" \"drafts/**/*.md\"",
+    "check": "npm run build && npm run check:html && npm run check:seo && npm run check:links && npm run check:a11y && npm run check:lighthouse && npm run check:md"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "^0.16.1",
+    "html-validate": "^10.11.3",
+    "http-server": "^14.1.1",
+    "linkinator": "^8.1.0",
+    "markdownlint-cli2": "^0.24.2",
+    "playwright": "^1.65.2"
+  }
+}

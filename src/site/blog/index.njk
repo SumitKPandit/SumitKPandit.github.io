@@ -1,0 +1,37 @@
+---
+layout: layouts/base.njk
+title: Writing
+description: Notes on engineering leadership, AI-augmented teams, careful code review, and shipping software that holds up.
+ogType: website
+---
+<section class="blog-index">
+  <header class="wrap blog-index__head">
+    <p class="eyebrow">Writing</p>
+    <h1>Notes from the middle of the shift.</h1>
+    <p class="blog-index__dek">Engineering leadership, AI-augmented teams, and shipping software that holds up. No hype, no hot takes — just what I’m learning as I move from building to leading.</p>
+  </header>
+
+  <div class="wrap post-list">
+    {% for post in collections.posts %}
+    <a class="post-list__item" href="{{ post.url }}">
+      <time class="post-list__date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>
+      <span class="post-list__title">{{ post.data.title }}</span>
+      <span class="post-list__desc">{{ post.data.description }}</span>
+    </a>
+    {% else %}
+    <p class="post-list__empty">Nothing published yet. The first post is on its way.</p>
+    {% endfor %}
+  </div>
+
+  <p class="wrap blog-index__feed"><a class="link-underline" href="/blog/feed.xml">RSS feed</a></p>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Sumit Kumar Pandit — Writing",
+  "url": "{{ site.url }}/blog/",
+  "description": "Notes on engineering leadership, AI-augmented teams, careful code review, and shipping software that holds up.",
+  "author": {"@type": "Person", "name": "Sumit Kumar Pandit", "url": "{{ site.url }}/"}
+}
+</script>

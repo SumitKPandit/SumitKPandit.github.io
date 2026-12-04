@@ -1,6 +1,12 @@
 # Local design-review artifacts and screenshots
 .hallmark/
 directions/
+out/
+
+# Build output and dependencies
+_site/
+node_modules/
+.lighthouseci/
 
 # macOS
 .DS_Store

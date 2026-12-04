@@ -6,7 +6,7 @@
 web
 
 ## Visual World
-Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black ink, hairline rules, and one blue accent. Inter carries the reading; JetBrains Mono marks metadata, dates, and section labels. The hero is a single composed grid with the portrait as the only large image. Company logos are monochrome SVG marks that reveal brand color on hover. The career record is the centrepiece, not a decorative timeline.
+Modern Minimal — a quiet, editorial portfolio and writing site. Warm neutral paper, near-black ink, hairline rules, and one blue accent. Inter carries the reading; JetBrains Mono marks metadata, dates, and section labels. The hero is a single composed grid with the portrait as the only large image. Company logos are monochrome SVG marks that reveal brand color on hover. The career record is the centrepiece, not a decorative timeline. The blog keeps the same shell and type system: a single reading column, dates in mono, no cards or decoration.
 
 ## Color
 - Background: #F7F7F4 (warm neutral paper)
@@ -30,6 +30,8 @@ Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black 
 - Body: 16px / 1.55; secondary text 14–15px; lead clamp(20px, 1.6vw, 23px) / 1.38.
 - Labels: 11px JetBrains Mono, uppercase, tracking 0.08em.
 - Role titles: 21px / 1.25, weight 600, tracking -0.025em.
+- Post title: clamp(38px, 4.8vw, 60px), line-height 1.02, tracking -0.05em.
+- Post body: 18px / 1.75, secondary ink; 17px below 860px.
 
 ## Spacing
 - Wrap: min(1200px, 100% - 96px); gutters 48px desktop, 32px at 1024px, 24px at 860px, 20px at 560px.
@@ -38,6 +40,8 @@ Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black 
 - Experience rows: 40px vertical, 48px column gap; 32px vertical on mobile.
 - Section head: 48px bottom margin; 32px on mobile.
 - Content measure: 38ch lead, 34ch section note, 64ch body.
+- Blog index: 820px reading column, 88px top / 96px bottom desktop; 56px / 72px mobile.
+- Blog post: 840px header, 720px body and footer, 80px top / 96px bottom desktop; 48px / 72px mobile.
 
 ## Layout
 - Hero: one grid, 1fr / 0.6fr, 80px column gap. Name and meta stack above the intro in the left column; the framed portrait spans both rows on the right. Below 860px it becomes a single column: name/meta, portrait, intro.
@@ -48,6 +52,8 @@ Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black 
 - Contact: 1.1fr / 1fr on ink; one column at 860px.
 - Footer: 1.4fr / 1fr / 1fr; two columns at 860px, one at 560px.
 - Nav: 72px desktop, 64px mobile; links collapse into a details menu at 860px.
+- Blog index: one centred 820px column; head, hairline-bounded post rows, and RSS link share the same left edge.
+- Post: 840px header and 720px body, both centred; body text stays narrower than the title for hierarchy.
 
 ## Components
 - Buttons: solid ink, 1px ink border, 48px min height, no radius, white text.
@@ -57,6 +63,8 @@ Modern Minimal — a quiet, editorial portfolio. Warm neutral paper, near-black 
 - Menu: details/summary; panel with separators between links only, no divider before the first link.
 - Experience outcome: blue left rule and a short outcome line above the original bullets.
 - Awards: name / organization / year rows with hairline rules.
+- Blog rows: mono date in a 150px column, title and description in the main column; hairline separators; title turns accent on hover.
+- Blog post: mono byline (date · reading time), readable 720px measure, blue left rule on blockquotes.
 
 ## Motion
 - Hover and focus transitions: 0.15–0.2s cubic-bezier(0.16, 1, 0.3, 1).

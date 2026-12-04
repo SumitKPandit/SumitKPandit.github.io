@@ -12,25 +12,28 @@ Primary: recruiters, hiring managers, and peers evaluating Sumit's professional 
 
 ## Product Purpose
 
-A personal portfolio that communicates Sumit Kumar Pandit's professional identity: 11+ years as a full-stack engineer across consumer SaaS, healthcare, consulting, and enterprise SAP, with a transition into engineering management. It should feel credible, unhurried, and human — not like a template.
+A personal portfolio and writing site that communicates Sumit Kumar Pandit's professional identity: 11+ years as a full-stack engineer across consumer SaaS, healthcare, consulting, and enterprise SAP, now leading technical direction and moving into engineering management. The site pairs the career record with a blog about engineering leadership in the AI age. It should feel credible, unhurried, and human — not like a template.
 
 ## Positioning
 
-A senior engineer who builds things that hold up under real usage, mentors like a teacher, and prefers boring tech that scales. The site should reflect that sensibility: substance over flash, clarity over cleverness.
+An engineering leader for the AI age: someone who leads teams that ship with AI without lowering the bar, and who writes about AI-assisted delivery, careful code review, and the move from building to leading. Use engineering-leader language, not a formal Engineering Manager title, until that title is formal. The site should reflect the same sensibility as the work: substance over flash, clarity over cleverness, judgment over hype.
 
 ## Operating Context
 
-- Single-page portfolio hosted on GitHub Pages (static HTML/CSS/JS, no build step).
-- Sections: Hero, Experience (4 companies), About, Skills, Recognition, Contact.
+- Eleventy-built static site hosted on GitHub Pages, deployed by GitHub Actions from `main`.
+- Sections: Hero, Experience (4 companies), About, Writing, Skills, Recognition, Contact.
+- Blog at `/blog/` with Atom feed at `/blog/feed.xml`, sitemap, and a custom 404.
 - Mobile responsive; no theme toggle.
-- One blog post exists in src/posts/ but is not linked from the site.
+- One published post plus drafts; the older Advaita Vedanta post in `src/posts/` is not part of the professional blog.
 
 ## Capabilities and Constraints
 
-- Static site only — no server, no database, no framework. HTML/CSS/JS in one file.
+- Static output only — no server, no database, no client framework.
+- Markdown posts build through Eleventy; no CMS.
 - Must work on mobile (currently responsive).
 - No analytics or tracking.
 - Email is lightly obfuscated in JS.
+- CI checks HTML, SEO metadata, links, accessibility, Lighthouse budgets, and Markdown before merge.
 - Design should be clean, minimal, and not template-like.
 
 ## Brand Commitments
@@ -38,16 +41,16 @@ A senior engineer who builds things that hold up under real usage, mentors like 
 - Name: Sumit Kumar Pandit
 - Location: Bengaluru, India
 - Accent color: blue (#2F5BEA) on warm neutral paper (#F7F7F4).
-- Tagline: "Building things that hold up under real usage."
-- How I work: ship small, measure, iterate. prefer boring tech that scales. review code like a teacher, not a gatekeeper. mentor > manage.
+- Tagline: "I lead a team that ships with AI — without lowering the bar."
+- How I work: ship small, measure, iterate. prefer boring tech that scales. use AI for leverage, not a substitute for judgment. review code like a teacher, not a gatekeeper. mentor > manage.
 
 ## Evidence on Hand
 
 - 4 company roles with dates and bullet points (Onclusive, Cerner, EY, IBM).
 - 5 recognition awards with org and year.
 - Skill groups: Languages, Frontend, Backend & APIs, Data & tools, Leadership.
-- One blog post (Advaita Vedanta) in src/posts/, not linked.
-- One professional portrait (assets/sumit-profile.jpg) and four company logo SVGs (assets/logos/).
+- One published post ("Why I'm writing about engineering leadership in the AI age") and two drafts.
+- One social preview image (assets/og.png), one professional portrait (assets/sumit-profile.jpg), and four company logo SVGs (assets/logos/).
 - No project screenshots or testimonials.
 
 ## Product Principles

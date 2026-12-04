@@ -1,0 +1,27 @@
+---
+permalink: /blog/feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.name }} — Writing</title>
+  <subtitle>{{ site.description }}</subtitle>
+  <link href="{{ site.url }}/blog/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/blog/"/>
+  <updated>{{ collections.posts[0].date | dateToRfc3339 }}</updated>
+  <id>{{ site.url }}/blog/</id>
+  <author>
+    <name>{{ site.name }}</name>
+    <uri>{{ site.url }}/</uri>
+  </author>
+  {% for post in collections.posts %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <link href="{{ site.url }}{{ post.url }}"/>
+    <updated>{{ post.date | dateToRfc3339 }}</updated>
+    <id>{{ site.url }}{{ post.url }}</id>
+    <summary>{{ post.data.description }}</summary>
+    <content type="html">{{ post.templateContent | htmlToAbsoluteUrls(site.url + post.url) | safe }}</content>
+  </entry>
+  {% endfor %}
+</feed>
