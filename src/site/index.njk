@@ -430,7 +430,7 @@ img { display: block; }
 
 /* Contact */
 .contact { background: var(--ink); color: #fff; padding-block: 96px; }
-.contact__inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: 80px; align-items: end; }
+.contact__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
 .contact .eyebrow { color: var(--accent-light); }
 .contact h2 {
   font-size: clamp(36px, 4.4vw, 60px);
@@ -439,19 +439,16 @@ img { display: block; }
   font-weight: 600;
 }
 .contact__line { margin-top: 20px; max-width: 44ch; font-size: 16px; line-height: 1.55; color: #c9c9c1; }
-.contact__actions { display: grid; gap: 24px; justify-items: start; }
-.contact__email {
-  font-size: clamp(30px, 3.4vw, 48px);
-  line-height: 1.05;
-  letter-spacing: -0.045em;
-  font-weight: 600;
-  color: #fff;
-  border-bottom: 1px solid #4a4a44;
-  padding-bottom: 6px;
-  transition: color 0.18s var(--ease), border-color 0.18s var(--ease);
-}
-.contact__email:hover { color: var(--accent-light); border-color: var(--accent-light); }
-.contact__elsewhere { display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: #c9c9c1; }
+.contact__elsewhere { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 28px; font-size: 14px; color: #c9c9c1; }
+.contact__form { display: grid; gap: 10px; max-width: 520px; }
+.contact__label { font-size: 13px; color: #c9c9c1; margin-top: 6px; }
+.contact__input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #5a5a54; background: #232321; color: #fff; font: inherit; font-size: 16px; }
+.contact__input::placeholder { color: #a8a8a1; }
+.contact__input:focus { outline: 2px solid var(--accent-light); outline-offset: 2px; border-color: var(--accent-light); }
+.contact__input--area { min-height: 120px; resize: vertical; padding-top: 12px; }
+.contact__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact__submit { justify-self: start; margin-top: 8px; background: #fff; color: var(--ink); border-color: #fff; }
+.contact__submit:hover { background: #e8e8e3; border-color: #e8e8e3; color: var(--ink); }
 .contact__elsewhere a {
   border-bottom: 1px solid #4a4a44;
   padding-bottom: 2px;
@@ -611,10 +608,10 @@ img { display: block; }
         <p class="hero__lead">I lead a team that ships with AI — without lowering the bar.</p>
         <p class="hero__sub">Eleven years of full-stack work, now running technical direction and delivery at Onclusive. Writing about AI-augmented teams, careful review, and the move into management.</p>
         <div class="hero__actions">
-          <a class="btn" href="/blog/">Read the writing</a>
+          <a class="btn" href="#subscribe">Get new posts by email</a>
+          <a class="link-underline" href="/blog/">Read the writing</a>
           <a class="link-underline" href="#contact">Start a conversation</a>
           <a class="link-underline" href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="link-underline" href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
         </div>
         <p class="hero__now">Leading technical direction at Onclusive India · moving into engineering management.</p>
       </div>
@@ -859,14 +856,21 @@ img { display: block; }
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Let’s talk.</h2>
         <p class="contact__line">Open to conversations about engineering leadership, AI-augmented teams, or full-stack delivery.</p>
-      </div>
-      <div class="contact__actions">
-        <a class="contact__email" href="#" id="email-cta">Email Sumit</a>
         <div class="contact__elsewhere">
           <a href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/sumitkpandit" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
+      <form class="contact__form" method="post" action="https://g3plus.tail27ea42.ts.net:8444/contact">
+        <label class="contact__label" for="contact-name">Name</label>
+        <input class="contact__input" id="contact-name" name="name" type="text" autocomplete="name" required>
+        <label class="contact__label" for="contact-email">Email</label>
+        <input class="contact__input" id="contact-email" name="email" type="email" autocomplete="email" required>
+        <label class="contact__label" for="contact-message">Message</label>
+        <textarea class="contact__input contact__input--area" id="contact-message" name="message" rows="4" required></textarea>
+        <label class="contact__hp" aria-hidden="true">Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+        <button class="btn contact__submit" type="submit">Send message</button>
+      </form>
     </div>
   </section>
 
@@ -902,10 +906,6 @@ img { display: block; }
 
 <script>
   (function () {
-    var u = "panditsumitkumar";
-    var d = "gmail.com";
-    var link = document.getElementById("email-cta");
-    if (link) link.setAttribute("href", "mailto:" + u + "@" + d);
     document.querySelectorAll(".menu__panel a").forEach(function (a) {
       a.addEventListener("click", function () {
         var menu = a.closest("details");
