@@ -146,7 +146,6 @@ img { display: block; }
   display: grid;
   gap: 18px;
   padding-bottom: 32px;
-  border-bottom: 1px solid var(--line);
 }
 .hero__name {
   font-size: clamp(44px, 6.2vw, 80px);
@@ -252,7 +251,7 @@ img { display: block; }
 
 /* Experience */
 .experience { border-top: 1px solid var(--line); padding-block: 96px; }
-.jobs { border-bottom: 1px solid var(--line); }
+.jobs { }
 .job {
   display: grid;
   grid-template-columns: 160px 1fr;
@@ -379,6 +378,7 @@ img { display: block; }
   transition: color 0.15s var(--ease);
 }
 .writing__desc { grid-column: 2; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 64ch; }
+.writing__item:last-child { border-bottom: 0; }
 .writing__item:hover .writing__title { color: var(--accent); }
 .writing__all { margin-top: 28px; }
 
@@ -392,7 +392,7 @@ img { display: block; }
 .subscribe__input:focus { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
 .subscribe__fallback { font-size: 14px; color: var(--muted); display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .subscribe__sep { color: var(--line-strong); }
-.writing .subscribe { max-width: none; }
+.writing .subscribe { max-width: none; border-top: 0; padding-top: 0; margin-top: 40px; }
 .writing .subscribe__form { max-width: 560px; }
 @media (max-width: 420px) {
   .subscribe__form { flex-direction: column; align-items: stretch; }
@@ -402,7 +402,7 @@ img { display: block; }
 
 /* Skills */
 .skills { padding-block: 96px; }
-.skill-list { border-bottom: 1px solid var(--line); }
+.skill-list { }
 .skill-row {
   display: grid;
   grid-template-columns: 200px 1fr;
@@ -415,7 +415,7 @@ img { display: block; }
 
 /* Recognition */
 .recognition { padding-block: 96px; border-top: 1px solid var(--line); }
-.awards { list-style: none; border-bottom: 1px solid var(--line); }
+.awards { list-style: none; }
 .award {
   display: grid;
   grid-template-columns: 1.4fr 1fr 80px;
