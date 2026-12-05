@@ -3,5 +3,13 @@
   "url": "https://sumitkpandit.com",
   "description": "Engineering leadership in the AI age. Notes on AI-augmented teams, careful code review, and the move from building to leading.",
   "author": "Sumit Kumar Pandit",
-  "location": "Bengaluru, India"
+  "location": "Bengaluru, India",
+  "cfAnalyticsToken": "",
+  "subscribe": {
+    "enabled": true,
+    "action": "https://g3plus.tail27ea42.ts.net:8443/subscription/form",
+    "listUuid": "2fda750a-e51a-4cad-b4c0-4956231ec60a",
+    "title": "Get new posts by email",
+    "note": "Occasional notes on engineering leadership and AI-augmented teams. No spam. Unsubscribe anytime."
+  }
 }
