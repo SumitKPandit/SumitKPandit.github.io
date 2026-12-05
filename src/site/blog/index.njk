@@ -23,10 +23,10 @@ ogType: website
     {% endfor %}
   </div>
 
-  <div class="wrap subscribe" id="subscribe" aria-labelledby="subscribe-title">
+  <section class="wrap subscribe" id="subscribe" aria-labelledby="subscribe-title">
     <p class="eyebrow">Stay in the loop</p>
-    <h2 class="subscribe__title" id="subscribe-title">Get new posts by email</h2>
-    <p class="subscribe__note">Occasional notes on engineering leadership and AI-augmented teams. No spam. Unsubscribe anytime.</p>
+    <h2 class="subscribe__title" id="subscribe-title">{{ site.subscribe.title }}</h2>
+    <p class="subscribe__note">{{ site.subscribe.note }}</p>
     {% if site.subscribe.enabled and site.subscribe.action %}
     <form class="subscribe__form" method="post" action="{{ site.subscribe.action }}">
       <input type="hidden" name="nonce" value="">
@@ -38,7 +38,7 @@ ogType: website
     {% else %}
     <p class="subscribe__fallback"><a class="link-underline" href="/blog/feed.xml">Subscribe via RSS</a><span class="subscribe__sep">·</span><a class="link-underline" href="https://linkedin.com/in/sumitkpandit" target="_blank" rel="noopener">Follow on LinkedIn</a></p>
     {% endif %}
-  </div>
+  </section>
 </section>
 <script type="application/ld+json">
 {
