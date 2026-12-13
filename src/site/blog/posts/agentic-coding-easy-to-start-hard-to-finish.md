@@ -47,7 +47,7 @@ Nothing merges without clean QA and review from those sessions; the author’s o
 
 ## The honest part
 
-Herdwright does not fix vague requirements: hand it a foggy task and you get a well-organised fog. It asks you to decide earlier, in writing. And process has a cost — for a one-line change, plan, build, QA and review is ceremony.
+Herdwright is built to interrogate vagueness in planning, not to work around it. A vague first message is the normal starting point, not a vague output: it asks the questions — and keeps asking where an answer changes the outcome — until the idea becomes a specific plan that can be built and checked. And process has a cost — for a one-line change, plan, build, QA and review is ceremony.
 
 What changes is structural, and I would rather describe it that way than quote a productivity number I cannot stand behind. Parallel workers run bounded by the token allowance and session limit you set; several can share one repository, each in its own worktree, without colliding. Review and QA run in parallel by default. The finished-and-unnoticed gap closes — a finished worker is brought back in front of you, and while one task waits on your answer the others keep moving. My attention moves to questions only I can answer — right problem, acceptable risk, “done” as agreed?
 
